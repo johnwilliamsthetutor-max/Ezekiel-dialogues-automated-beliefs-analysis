@@ -15,7 +15,7 @@ the lowest dialogue in the corpus that has no candidates.
 import re, sys, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
-CORPUS = HERE.parent / "dialogues"
+CORPUS = HERE / "dialogues"
 
 def ids():
     return sorted({m.group(1) for p in CORPUS.glob("*.txt")
