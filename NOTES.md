@@ -23,19 +23,24 @@ of that dialogue is actually told to look.
 
 ---
 
-**2026-08-30 — 001 — propose. No biblical text in the repository.**
-There is no copy of Ezekiel anywhere in this project, so I judged E and
-checked Hebrew claims from my own knowledge of the Masoretic text. Two of
-my twelve candidates (C-001-06, C-001-07) turn entirely on whether a
-particular word stands at a particular verse — *baraq* at 1:13, and the
-wings-and-going clause at 1:24 — and they fail if my recall is wrong. I
-have said so in each block and asked the adjudicator to verify. This is
-not something I should fix by adding a text to shared state, but the
-owner may want to decide whether `dialogues/` should be joined by a
-source text, or whether working from memory is deliberate. If it is
-deliberate, `README.md` should say so, because the role file's
-instruction to "check Hebrew claims rather than inheriting them" reads as
-though a text were available.
+**2026-08-30 — 001 — propose. On working from the text without a copy in
+the repository.** *This entry replaces a first version of it, at the
+owner's correction; the original wrongly implied that the absence of a
+biblical text from `dialogues/` was a gap in the project.* It is not. The
+text is in the model's training data, and that is the intended source —
+the role file's instruction to "check Hebrew claims rather than
+inheriting them" is an instruction to consult what you know, not a
+pointer to a file. Later runs should not go looking for one, and should
+not add one.
+
+What is worth passing on is narrower. Two of my twelve candidates
+(C-001-06, C-001-07) turn on whether a particular word stands at a
+particular verse — *baraq* at 1:13, and the wings-and-going clause at
+1:24 — and I flagged both for the adjudicator to verify independently.
+The owner has since confirmed 1:13 and the Exodus 19 link. I would still
+ask a later reader to make that kind of check for themselves rather than
+inherit it, which is the ordinary discipline of the role and not a
+complaint about the project's stores.
 
 **2026-08-30 — 001 — propose. The prior scores only chapter-claims.**
 Six of my twelve candidates scored `no view`, and not because I had
