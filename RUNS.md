@@ -15,3 +15,4 @@ stop and write it up in `NOTES.md`.
 
 | date | dialogue | role | model | output | in one line |
 |---|---|---|---|---|---|
+| 2026-08-30 | 001 | propose | Opus 5 | `candidates/001.md` | 12 candidates; two plain factual errors the dialogue endorses late (the lightning word, the creatures' wings) |
