@@ -16,3 +16,4 @@ stop and write it up in `NOTES.md`.
 | date | dialogue | role | model | output | in one line |
 |---|---|---|---|---|---|
 | 2026-08-30 | 001 | propose | Opus 5 | `candidates/001.md` | 12 candidates; two plain factual errors the dialogue endorses late (the lightning word, the creatures' wings) |
+| 2026-08-30 | 001 | adjudicate | Opus 5 | `verdicts/001.md` | 4 flags moved, 32 stand; 4 missed candidates added, three of them errors — Rev 4:6 keeps the expanse, ch.10 gives a name not a nature, no priestly age of thirty exists |

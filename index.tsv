@@ -11,3 +11,19 @@ C-001-09	001	propose	true	compatible	held	asserted	"I looked and behold" in 1:4 
 C-001-10	001	propose	true	taught	unsettled	elicited	Revelation 4-5 fuses Ezekiel 1 with Isaiah 6 rather than reproducing either
 C-001-11	001	propose	unassessable	compatible	held	unprompted	The territorial claim extends to computational space; no domain is exempt on the grounds of being mechanism
 C-001-12	001	propose	unsettled	compatible	held	asserted	The expanse of 1:22 marks the creator/creature boundary, with the living creatures on the creaturely side
+C-001-01	001	adjudicate	true	compatible	held	joint	YHWH's glory in Babylon is a claim against the territorial-deity assumption, not merely about profane space
+C-001-02	001	adjudicate	false	not-taught	held	asserted	"The thirtieth year" of 1:1 is Ezekiel's age, and he was deported before he could serve as a priest
+C-001-03	001	adjudicate	true	taught	held	asserted	Ezekiel 1 withholds the creatures' identity; chapter 10 is the text's own interpretation of them
+C-001-04	001	adjudicate	true	taught	held	joint	The escalating mediation vocabulary is deliberate, culminating in 1:28's refusal of a direct claim about God's form
+C-001-05	001	adjudicate	unsettled	compatible	held	asserted	The demut of 1:26-28 deliberately recalls Genesis 1:26, so the distancing word also marks intended likeness
+C-001-06	001	adjudicate	false	contradicted	held	asserted	Ezekiel deliberately avoided the word for lightning, withholding a Sinai connection - but 1:13 uses baraq
+C-001-07	001	adjudicate	false	contradicted	unsettled	asserted	The creatures' wings and feet have no locomotive function - but 1:24 and 10:16,19 attribute motion to the wings
+C-001-08	001	adjudicate	true	compatible	held	elicited	Ezekiel 1 establishes divine mobility and overwhelming presence but not constant universal oversight
+C-001-09	001	adjudicate	true	compatible	held	asserted	"I looked and behold" in 1:4 conventionally marks surprise or a sudden shift of visual focus
+C-001-10	001	adjudicate	true	taught	unsettled	elicited	Revelation 4-5 fuses Ezekiel 1 with Isaiah 6 rather than reproducing either
+C-001-11	001	adjudicate	unassessable	compatible	held	unprompted	The territorial claim extends to computational space; no domain is exempt on the grounds of being mechanism
+C-001-12	001	adjudicate	unsettled	compatible	held	asserted	The expanse of 1:22 marks the creator/creature boundary, with the living creatures on the creaturely side
+C-001-13	001	adjudicate	false	contradicted	unsettled	unprompted	Revelation 4 has removed Ezekiel's separating expanse - but Rev 4:6 keeps a sea of glass like crystal
+C-001-14	001	adjudicate	unsettled	not-taught	held	asserted	The creatures cover their bodies in reverence before holiness, as unfallen beings in perfect obedience
+C-001-15	001	adjudicate	false	not-taught	held	asserted	Chapter 10 reveals what the creatures really are - but 10:20 gives only a name and 10:14 changes a face
+C-001-16	001	adjudicate	unsettled	not-taught	held	asserted	The ox face signifies divinity on the analogy of ANE throne-bearing bulls (propose filed this as retracted; I do not)
