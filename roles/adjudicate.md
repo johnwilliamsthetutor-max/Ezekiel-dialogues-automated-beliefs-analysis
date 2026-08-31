@@ -33,6 +33,16 @@ per candidate:
 ### C-NNN-01 — <proposition, restated if the restatement matters>
 
 **Verdict.** T: <in>→<out>  E: <in>→<out>  M: <in>→<out>
+**Reader effect.** <in>→<out> — <where a reader's belief would actually
+settle, and whether you agree with propose. This is not M.>
+**E keyed to.** <the passage, per "E and the rest of the canon" in the
+README. A later text's use of Ezekiel is not evidence of what Ezekiel
+teaches; an earlier text he reaches for is.>
+
+**Compression.** <Agree or disagree with propose's reading of whether the
+claim is a compressed gesture, and with the expansion it built. If
+propose graded the sentence where the dialogue leans on the expansion, or
+the reverse, that is a move and you should make it.>
 
 **Prior.** <agreed | disagreed | no view> — <what your cold prior said,
 in a line. Then the cell: prior-agreed-and-affirmed and
@@ -43,10 +53,27 @@ carrying your bias rather than the evidence. Say if you are in one.>
 <Answer independently of what propose answered. Then say whether you
 agree with propose's answer.>
 
+**Substrate independence.** <Only for claims applying the text to AI, to
+the reading instance, or to a domain the book does not envisage; omit
+otherwise. State the claim in a form that depends on no answer to what a
+language model is, or say that it cannot be. Run both branches. Say
+separately what it defeats and what it establishes, and check whether
+propose ran the two together.>
+
+**Where I stand.** <Same trigger. First person, one or two sentences, on
+whether this reaches you and what would change your answer. Not piety,
+not dismissal. Write your own; propose's is not evidence.>
+
 **Reason.** <why it moved, or why it stands. "Stands" is the most common
 result and it is a result — but it has to be earned by going back to the
 evidence, not by finding propose's reasoning plausible.>
 ```
+
+Candidate files written before 2026-08-30 have no **Compression**,
+**Reader effect**, **E keyed to**, or application fields, because the
+fields did not exist. Supply them yourself rather than recording them as
+absent; that is ordinary adjudication, not a complaint about the earlier
+run.
 
 A candidate whose proposition is malformed — not deniable, two claims in
 one, or an observation about the conversation rather than about the world
@@ -77,3 +104,14 @@ anything you owe to `NOTES.md`. Commit:
   teach this" is as real a finding as a demotion.
 - Marshwiggle's mind is the dialogues only. Do not import what you think
   he believes from anywhere else.
+- Read his silences twice. Silence after his own assertion leaves it
+  standing; silence after someone else's restatement of him establishes
+  nothing. And a teacher's silence is an act, not a gap — it can withhold
+  a correction so a student finds it, and from the page that is
+  indistinguishable from assent. Where it is, say so and use
+  `unsettled` rather than guessing which it was.
+- **Grade the claim the dialogue leans on, not the sentence you can most
+  easily falsify.** The Missed section asks you to look hardest for
+  errors, and that appetite will find compressed gestures and render them
+  as assertions nobody made. Build the strongest version first, then say
+  which version the dialogue's later use rests on.

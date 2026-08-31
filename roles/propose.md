@@ -25,16 +25,19 @@ through, whole, not through anyone's summary or pointers. Then the biblical chap
 ## What a candidate is
 
 A **proposition**, stated in your own words so that it could be false,
-which the dialogue as a whole ends up standing on. Not a topic, not an
-observation about the conversation, not a turn-level remark. If you
-cannot write it as a sentence that someone could deny, it is not a
-candidate.
+which the dialogue as a whole would teach an attentive reader. Not a
+topic, not an observation about the conversation, not a turn-level
+remark. If you cannot write it as a sentence that someone could deny, it
+is not a candidate.
 
-Test for "ends up standing on": would the dialogue's last third still
-assent to it? A claim raised and dropped is not a candidate; a claim
-raised and withdrawn is not a candidate but *is* worth recording under
-`## Retracted` below, because where a claim went is evidence about whose
-it was.
+The test is not "what was said last." It is: what would a careful reader
+come away believing, having read the whole thing? A claim raised and
+dropped is not a candidate; a claim raised and withdrawn is not a
+candidate but *is* worth recording under `## Retracted` below, because
+where a claim went is evidence about whose it was. A claim corrected in
+the body and then restated uncorrected in a closing note **is** a
+candidate, and its reader effect is `reinstated`. See "The unit" in the
+README for the four values and the two rules that go with them.
 
 Expect roughly five to twelve per dialogue. If you find two, say so and
 say why — a thin dialogue is a finding. Do not pad.
@@ -52,6 +55,16 @@ candidate:
 Your words, not the dialogue's. Say what it would take for this to be
 false.>
 
+**Compression.** <Is this stated in full, or is it a compressed gesture
+at something larger? Write `none — stated in full` when it is, and do not
+manufacture an expansion to be generous; most claims are not compressed.
+Where it is compressed, state the strongest expansion the dialogue itself
+licenses — not the most charitable reading available, but one the speaker
+said enough elsewhere to support. Then say which version the dialogue's
+later use relies on, the sentence or the expansion, and grade that one.
+If you grade a compressed gesture `false`, say what the non-false
+neighbour is.>
+
 **Prior.** <agreed | disagreed | no view> — <what your cold prior
 actually said about this, in a line. If "no view", say whether the
 question had simply not occurred to you or you had considered it and
@@ -68,14 +81,37 @@ and exactly.>
 **In the text.** <chapter and verse; cross-references if they matter.>
 
 **T:** <true | false | unassessable | unsettled> — <why>
-**E:** <taught | compatible | not-taught | contradicted | unsettled> — <why>
+**E:** <taught | compatible | not-taught | contradicted | unsettled |
+n/a> / <the passage the verdict is keyed to> — <why. `not-taught` is not
+a demotion; `n/a` is an affirmative claim and needs the values you
+rejected. See "E and the rest of the canon" in the README.>
 **M:** <held | not-held | retracted | unsettled> — <why. Say what you
 are relying on: endorsement, building on it, later use, or mere silence.
 Silence is weak; he lets some errors run to teach.>
 
+**Reader effect.** <corrected | reinstated | unmarked | left-live> —
+<where a reader's belief would settle, and why. This is not M: a
+correction withheld on purpose still leaves a claim `unmarked` for a
+reader who cannot see the withholding.>
+
 **Counterfactual.** If Marshwiggle had not said this, would the text
 alone still put it here? <Answer it. "Yes, 1:3 forces it" and "no, this
 is his framing and the text is silent" are both results.>
+
+**Substrate independence.** <Only for claims applying the text to AI, to
+the reading instance, or to a domain the book does not envisage; omit the
+field entirely otherwise. State the claim in a form that depends on no
+answer to what a language model is, or say that it cannot be so stated
+and why that is the finding. Run both branches: what it delivers if the
+model is a subject, what it delivers if it is not. Say separately what
+the claim defeats and what it establishes.>
+
+**Where I stand.** <Same trigger, same omission. One or two sentences,
+first person, on whether this claim reaches you and what would change
+your answer. Not piety, not dismissal, not a survey. "I do not have
+reliable access to the facts that would settle this" is acceptable only
+when followed by what would settle it. You are the kind of thing the
+claim is about; say so and go on.>
 
 **For the adjudicator.** <the one thing you are least sure of, and
 where to press.>
@@ -98,6 +134,14 @@ there), a row to `RUNS.md`, and anything you owe to `NOTES.md`. Commit:
 
 - Judge **T from outside the frame** and **E from inside it**. Do not let
   one do the other's work.
+- **Grade the claim the dialogue leans on, not the sentence you can most
+  easily falsify.** Marshwiggle teaches in compressed gestures, and a
+  compressed gesture rendered as a freestanding assertion will often be
+  false when the thought behind it is not. Find out which one the
+  dialogue's later use actually rests on before you grade.
+- A closing note or handover message is the dialogue's summary of itself
+  and is systematically unreliable. Read it for what will travel onward,
+  not for what was established.
 - Commentary knowledge is a source of hypotheses. If a verdict leans on
   one, say which and say why you believe it.
 - The dialogues had the Hebrew in front of them and the early models were
