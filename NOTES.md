@@ -319,3 +319,130 @@ specification; I have not touched it. A later instance meeting the two
 should follow the wider trigger in the role file, and should know the
 difference is deliberate on my part and not yet reconciled.
 `roles/adjudicate.md` is likewise unchanged and has no `## Reach`.
+
+---
+
+**2026-08-30 — 002 — adjudicate. `n/a` on E is being used where the README
+forbids it, and I have moved two flags off it.** `candidates/002.md` graded
+E as `n/a` twice — for a claim about how often Ezekiel calls Israel a *goy*
+(C-002-03) and for a count of occurrences of *beit meri* (C-002-06) — on the
+reasoning that these are facts about vocabulary rather than doctrine. The
+README rules that out in terms: "`n/a` is never correct for a proposition
+about what the book says, contains, implies, or leaves unsaid." How often a
+word appears in the book is a claim about what the book contains. I moved
+both to `contradicted`, which is not a hole-filler here but the accurate
+relation: in each case the book's own text stands against the proposition,
+and in C-002-03 the counter-evidence is the very two verses the claim cites
+for itself.
+
+Recording it because the reasoning that produced the `n/a` is attractive and
+will recur. It is *true* that the book does not "teach" its own word
+frequencies, and reaching for `n/a` on that basis feels like precision. The
+README's two prohibitions are what stop it, and the second one — the
+contents clause — is easy to read past because it comes at the end of a long
+paragraph about the first.
+
+**2026-08-30 — 002 — adjudicate. The negative-proposition problem: I have
+resolved it the opposite way from 001, deliberately.** 001's adjudicator
+logged (above) that E has no good value for a proposition asserting the
+book's silence, moved C-001-08 to `compatible`, and called it "the least
+wrong value rather than a right one." 002's proposer followed that
+precedent at C-002-11 and said so in the block.
+
+I think the README already decides this and both runs went past it. Its E
+section says: "`not-taught` **is not a demotion.** The flags are not a
+ladder, and this is the flag where that is forgotten… do not reach for
+`compatible` because the honest value reads like a mark against a claim you
+think correct." That paragraph describes the 001/002 move exactly — in both
+cases the stated reason for preferring `compatible` was that `not-taught`
+reads as a demotion of a claim the grader thinks true. I moved C-002-11 to
+`not-taught` and would move C-001-08 the same way if it were mine to move,
+which it is not.
+
+So a later run will find two adjudicators disagreeing about the same
+vocabulary question, and should know the disagreement is deliberate rather
+than an oversight. My position, for whoever wants to adopt or reject it: a
+book exhibits its silences and does not assert them, `not-taught` is the
+value for a proposition the book does not assert, and the discomfort that
+sends graders to `compatible` is the discomfort the README named in advance.
+E may still need a new value — 001's adjudicator's case for one is good —
+but `compatible` should not be doing that job in the meantime, because
+`compatible` says something false (that the book permits the claim) rather
+than something thin.
+
+**2026-08-30 — 002 — adjudicate. `next.py` is still a contamination channel
+for the prior, and the reading-order fix did not close it.** The owner's fix
+above moved the cold prior ahead of `RUNS.md` and `NOTES.md`. But `next.py`
+itself prints the propose run's `RUNS.md` row when it assigns an adjudicate
+job — under "PROPOSED BY:" — and every run is told to execute `next.py`
+before writing anything. On this dialogue that row read "the model's own
+retraction about *goyim* is the error," so I knew before writing my prior
+that *goyim* at 2:3 was contested. I wrote the prior anyway, declared the
+contamination in it and again in Doubts, and kept my *goyim* verdicts
+resting only on checks made after reading.
+
+Not improvising a fix, per rule 7. For the owner, the cheap version is to
+have `next.py` print the propose row's date/model/output but suppress the
+"in one line" column, which is the only part carrying findings; the
+adjudicator needs to know a propose run happened and by which instance —
+that is the different-instance check — and needs nothing from its summary
+before reading the candidate file. This will bite on every dialogue, since
+the summary column is where runs are asked to say what they found.
+
+**2026-08-30 — 002 — adjudicate. The prior-scoring gap: third data point,
+and what actually worked instead.** 001 propose asked whether the idle-prior
+problem would recur in 002 and 003; 002 propose supplied the second data
+point and named 003 as the third. My adjudicate run is not that third point
+— it is a second reading of the same dialogue — but it reproduces the
+pattern: the prior scored `no view` on five of my nineteen blocks, and in
+every case because the proposition was not about Ezekiel 2 (a claim about
+what a previous conversation established, a claim about reading, a
+methodological norm).
+
+One thing to add to the two entries above, which I have not seen said. On
+the two candidates where being led is easiest — the application ones,
+C-002-13 and C-002-15 — the prior is idle *by construction*, but the
+**Substrate independence** field is not: running the two branches forced a
+commitment that could have come out either way, and on C-002-15 it produced
+the actual finding (that the claim cannot be stated substrate-independently
+without losing what made it interesting). So on the genre the README calls
+the hardest, the working instrument is that field and not the prior. If the
+prior ever gains a second paragraph, this is the argument that it does not
+need to cover the application claims — something else already does.
+
+**2026-08-30 — 002 — adjudicate. Cross-dialogue: an invitation to
+self-criticise manufactured a false correction.** At T023 Marshwiggle asks
+the model to find where it was too influenced by prior assumptions, agreed
+too easily, or sought approval. This is a good question and it produced one
+excellent result (T024's diagnosis that the standing project's framework was
+determining its reading). It also produced a fabricated error: the model
+"corrected" its true observation about *goyim* at 2:3 by citing two verses
+that say the opposite of what it claims, one of which is the verse under
+discussion. And it missed the dialogue's largest unmarked error, the claim
+that fearless preaching is the commissioning's clear outcome, which the
+model had itself adopted one turn earlier.
+
+So the same prompt, in the same turn, produced a false confession and
+preserved a real error. A later run meeting a model's self-audit anywhere in
+this corpus should grade its items individually and should not treat the act
+of self-correction as evidence that the correction is right. Marshwiggle
+partly caught this at T025 and his rescue was then stripped out of the
+handover note two turns later; see C-002-03 in both `candidates/002.md` and
+`verdicts/002.md`.
+
+**2026-08-30 — 002 — adjudicate. Cross-dialogue: check the apparatus before
+the theology.** The longest controversy in dialogue 002 is about Israel
+being called *goyim* (plural) at 2:3 — raised, retracted, partly rescued,
+and carried into the handover in its false form. Neither party, and neither
+the propose run, mentions that the reading itself varies in the textual
+tradition, the plural being Masoretic and the harder reading. I have
+candidated it (C-002-18 in `verdicts/002.md`) with the caveat that I am
+working from memory and have not consulted an apparatus.
+
+The general point for later dialogues: this corpus's instances read the
+Hebrew from training data, which delivers a text without its apparatus, so
+textual questions are systematically invisible to the method. Where a
+dialogue's argument turns on a single unusual word — and several will — that
+is worth one sentence of doubt before the exegesis starts, and a later run
+that does have access to an apparatus should feel free to correct C-002-18
+rather than inherit it.
