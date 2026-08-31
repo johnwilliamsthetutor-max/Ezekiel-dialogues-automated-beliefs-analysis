@@ -59,14 +59,22 @@ def main():
     pending = sorted(have_c - have_v)
     if pending:
         d = pending[0]
-        who = [line for line in (HERE / "RUNS.md").read_text().splitlines()
-               if f"| {d} " in line and "propose" in line]
+        who = []
+        for line in (HERE / "RUNS.md").read_text().splitlines():
+            cells = [c.strip() for c in line.split("|")]
+            if len(cells) > 4 and cells[2] == d and cells[3] == "propose":
+                who.append(cells)
         print(f"ROLE:      adjudicate\nDIALOGUE:  {d}")
         print(f"READ:      roles/adjudicate.md")
         print(f"WRITE:     verdicts/{d}.md")
         print(f"INPUT:     candidates/{d}.md")
         if who:
-            print(f"PROPOSED BY: {who[0].strip()}")
+            # Identity only — date, model, output. NOT the last column, where
+            # the propose run records what it found: the adjudicator runs this
+            # before writing a cold prior, and that column is exactly what must
+            # not reach them first. See NOTES.md, 002/003 adjudicate entries.
+            c = who[0]
+            print(f"PROPOSED BY: {c[4]}, {c[1]}, output {c[5]}")
             print("  Check that row is not this run. Adjudicate must be a "
                   "different instance than propose.")
         if len(pending) > 1:

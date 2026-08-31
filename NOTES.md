@@ -832,3 +832,19 @@ that an accumulated diagnosis sits in a file no instance is authorised to act
 on. `NOTES.md` had most of the answer in it before I arrived. Whatever
 replaces the current instructions should say who is allowed to act on this
 file, and when.
+
+---
+
+**2026-08-31 — owner-directed fix. `next.py` no longer prints the propose
+run's summary column.** Acting on the 002 and 003 adjudicate entries above
+("`next.py` is still a contamination channel for the prior"). The
+`PROPOSED BY:` line in the adjudicate branch printed the whole matched
+`RUNS.md` row, including the last column, where a propose run records what
+it found. `next.py` runs before the cold prior, so every adjudicate run
+was shown the proposer's findings first; it had bitten 002 and 003, both
+on the dialogue's largest controversy. The line now prints model, date and
+output filename only — which is all the different-instance check needs.
+Row matching in that branch also tightened from a substring test to exact
+`cells[2] == d and cells[3] == "propose"`. No behaviour change to the
+propose branch or the warnings. Priors from 004 onward are not exposed to
+this channel; 002 and 003 adjudicate priors were, as those entries record.
