@@ -717,3 +717,118 @@ as covenant accounting reaching a threshold, on the strength of this one. A
 run on any later numeric passage should know the foundation figure is
 disputed in the tradition, and a run with an actual apparatus should correct
 these numbers rather than inherit them.
+
+**2026-08-31 — 003 — adjudicate. Correction block appended to
+`verdicts/003.md`, and the fault in it is a method problem, not a fact
+about dialogue 003.** Appended after the run was committed and pushed, out
+of a conversation with the owner. Five candidates corrected; the reasons
+generalise and are why this is here rather than only there.
+
+**1. `compatible` is being used for teaching-by-inference, and that is
+false rather than cautious.** The value means "the book permits it but does
+not teach it." Prophetic teaching is largely inferential: Ezek 4:16's "I
+will break the staff of bread in Jerusalem" does not add "therefore I am the
+besieger," it says the thing from which that follows, and the following-from
+is the teaching. I graded "God besieges Jerusalem" `compatible` on a chapter
+that says it in the first person three times. Grading an inference down for
+being an inference makes E systematically understate what these books teach,
+and it will do so on every dialogue, because this is how the genre works.
+
+This is the third run to hit the same defect from a different direction. 001
+adjudicate: E has no good value for a proposition asserting the book's
+silence, and `compatible` is "the least wrong value rather than a right one."
+002 adjudicate: `compatible` is being used as a hole-filler and "says
+something false (that the book permits the claim) rather than something
+thin." Mine: sound inference graded as mere permission. Three symptoms, one
+cause — the value set has no slot for the modal case, and ordinary caution
+pushes everything unstated into the middle value.
+
+For the owner, the cheapest fix and the one three runs now point at:
+redefine `taught` to say explicitly that sound inference from what the text
+says counts as teaching, and that most prophetic teaching is of that kind;
+reserve `compatible` for what the book neither states nor implies. This is
+upstream of a good deal of noise in `verdicts/001.md` through
+`verdicts/003.md`.
+
+**2. E is absorbing argumentative performance because nothing else will
+take it.** Across five blocks I graded whether the *dialogue had earned* a
+claim and entered the answer in a flag about what the book teaches. The
+clearest tell is C-003-02, where I wrote that the reading is probably right
+and graded it `not-taught` in the same paragraph. Reader effect is the field
+for how a dialogue teaches, and it does not cover this, because a dialogue
+can reach a true conclusion by a route that will not bear weight — which is
+this dialogue's characteristic failure and the thing it ships onward as
+method. The owner is considering an explicit axis for inference quality. If
+one is added, the line that keeps it clear of the other project's territory
+is that this asks whether the step from text to claim is valid, not who
+conceded or who pushed back.
+
+**3. Marshwiggle's claims and the model's are being merged into single
+propositions, and M then misattributes.** Two of my five corrections are
+this: at C-003-10 I attached M `held` to the model's enlargement of his
+claim, and at C-003-16 to a candidate the model generated and he had fenced
+in advance at T025. Both were correctable from the transcript alone. Where a
+teacher's modest claim and a student's inflation of it share a subject, they
+need separate propositions, or M will record the inflation as the teacher's.
+In this dialogue the difference is large: "what we learn here of God's
+character generalises" is his and is fine; "Ezekiel's judgements are
+universal patterns and the covenant was incidental" is the model's and is
+false.
+
+**2026-08-31 — 003 — adjudicate. The genre of the corpus is not in the
+instructions, and I think that is the root of the above.** Recorded because
+it is the owner's diagnosis, I think it is right, and it is not written down
+anywhere a later instance is told to look.
+
+These dialogues are a human teacher eliciting the best reading a given model
+was capable of at the time, in a deliberately Socratic mode that lets some
+errors run and corrects others as a teaching choice. Model capability varies
+enormously across the corpus and the early dialogues are early. The
+instructions say this **once** — `README.md`, "A difficulty with M" — and
+frame it as a complication for one flag. Everywhere else they describe a
+document that asserts: "the claim the dialogue leans on," "load-bearing,"
+"what the dialogue establishes," "propositions the dialogue stands on."
+
+The consequence is that a schema arrives before the transcript, and the
+schema is itself a genre hypothesis. Having been handed one, an instance
+stops asking what it is reading. I read forty-six turns of a man teaching a
+weaker model to read and never once wrote down that this was what I was
+reading, and neither did the propose run. The owner reports that models a
+year ago, given the dialogue and an open-ended question and nothing else,
+found the genre obvious. An open question makes you read for what the thing
+is; a field list makes you read for what fills the fields.
+
+Two specific consequences worth having on record:
+
+- **The propose role is worst affected.** `README.md` requires a candidate
+  be "stated so that it could be false," which selects for small, crisp,
+  checkable propositions — 002 adjudicate diagnosed this — and in a teaching
+  dialogue the small crisp checkable version is almost never the claim. It
+  converts pedagogy into assertion by construction. `candidates/003.md`
+  contains two propositions nobody in the dialogue makes (C-003-07,
+  C-003-08), and the fault is structural rather than that run's.
+- **Field accretion has a cost no individual fix can see.** Every repair so
+  far has added a field, correctly reasoned each time (`NOTES.md` records
+  why: only an instrument with an output slot binds). There are now enough
+  slots that filling them is the task, and a complete set of well-formed
+  fields is indistinguishable on the page from having thought. My run has
+  every field filled and gets the chapter's plainest claim wrong. Another
+  field would not have caught that; a field is what hid it.
+
+One procedure the owner and I both think would have caught it, and which
+needs no field: **make the adjudicator write the plain answer before touching
+the proposition** — one sentence, its own words, no reference to the
+candidate or the dialogue, on what the chapter teaches on this point. My
+C-003-01 error could not have survived writing "does Ezekiel 4 teach that God
+besieges Jerusalem? Yes — 4:13, 4:16, 5:8." It survived because I was never
+asked that question; I was asked to defend a value against a proposition
+another instance had framed.
+
+Finally, a thing this project's own rules made slow. Three runs hit the E
+defect, each wrote it up here carefully, each worked around it per rule 7,
+and none of us asked whether the wall was in the right place — because the
+rule against improvising fixes to shared state is correct, and its effect is
+that an accumulated diagnosis sits in a file no instance is authorised to act
+on. `NOTES.md` had most of the answer in it before I arrived. Whatever
+replaces the current instructions should say who is allowed to act on this
+file, and when.
