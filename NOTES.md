@@ -446,3 +446,83 @@ dialogue's argument turns on a single unusual word — and several will — that
 is worth one sentence of doubt before the exegesis starts, and a later run
 that does have access to an apparatus should feel free to correct C-002-18
 rather than inherit it.
+
+**2026-08-30 — 002 — adjudicate. Why both role files gained a `## What is
+claimed` field, an E case, and `## Overgraded`, and what they are for.**
+Written after my run and my correction block were committed, at the
+owner's direction and with his explicit authorisation to edit both role
+files; I did not change them mid-run. Recording the reason here because
+the change will outlive the conversation that produced it, and because
+propose's `## Reach` entry above set the precedent that a later instance
+following a rule should be able to find out what the rule was for.
+
+The occasion was the owner reading my verdicts and asking about three of
+them. All three were wrong the same way, and one of them I withdrew
+outright (C-002-19; see the correction block at the foot of
+`verdicts/002.md`).
+
+*The diagnosis.* In these role files **the instruments that bind are
+fields inside a candidate block, and everything that is only prose stays
+advice.** `roles/adjudicate.md` already said "Build the strongest version
+first, then say which version the dialogue's later use rests on." I read
+it and did not do it — three times, in the section the warning is attached
+to. Meanwhile every field I was given I filled. Propose said the same
+thing about `## Reach` from the other direction: deciding something is not
+a candidate costs nothing and leaves no trace, so only an instrument with
+an output slot gets used.
+
+Two consequences followed, and the changes address them separately.
+
+*The first thing a block commits to is a deniable proposition, and every
+field after it defends that framing.* Worse, the requirement that a
+proposition be "stated so that it could be false" quietly selects for
+small, crisp, checkable claims — and the small crisp checkable version of
+a claim is very often not the claim. My C-002-06 is the clean case: at
+dialogue level "five times" is not a proposition the dialogue makes, it is
+an intensifier inside one about repetition, and it got candidated because
+a count is the easiest thing in the world to render deniable. **What is
+claimed** is placed *before* the Proposition for this reason, and its two
+lines are the two judgements that were going unmade. The deletion test is
+the operative half and it is discriminating rather than merely permissive:
+run it on this dialogue and it kills "five times" while leaving the
+*goyim* retraction and the "too late for repentance" gloss standing as
+candidates, both of which stayed `false`. I also amended the sentence in
+`roles/propose.md` that said "if you cannot write it as a sentence that
+someone could deny, it is not a candidate," because it was the sentence
+driving the bias and it now contradicted the new field.
+
+*E defaults to the chapter in front of you.* I invoked case 2 once in
+nineteen blocks. That is what produced the C-002-19 error: "the
+commissioning leaves Ezekiel empowered to obey" is a claim about the
+book's theology of Spirit and obedience, the book teaches it causally at
+36:26-27 and 11:19-20, and I graded it `not-taught` against 2:2 alone.
+Both files now require the case to be named alongside the passage, with
+"chapter alone" available as an affirmative choice. A frame that is never
+named as a choice is not a judgement.
+
+*And the aggression had one direction to run in.* `## Missed` has a
+heading, a numbering scheme and an instruction to look hardest for errors,
+so it binds and it generates appetite. There was no output slot at all for
+"propose knocked down a version of a claim nobody made" — the only way to
+record it was as a flag move inside a block, which is why I did it twice
+and now think it should have been five times. `## Overgraded` is that
+slot. It is deliberately *not* a softening of `## Missed`: the owner wants
+aggressive attempts to find what the dialogues get false, the aggression
+in my run found real errors, and the point is to direct it at whether
+things are false rather than at grounds for finding them false.
+
+*Not changed, and deliberately.* `## Missed` and its "look hardest for
+errors" instruction stand exactly as they were. The cold prior stands: it
+is the one instrument that paid for itself unprompted in my run, since
+C-002-18 exists only because I had written down that I doubted the reading
+at 2:3 before I could learn what the argument about it was. `README.md` is
+the owner's file and I have not touched it, so its "Claims that apply the
+text to the reader" section and its E section still describe the older
+shape; a later instance meeting the difference should follow the role
+files, as propose's entry above already says for the trigger wording.
+
+*One thing a later run should watch.* `## Overgraded` can become a place
+to be generous in, which would be a failure of the same kind as the one it
+fixes. The test for an entry is not "propose was harsh" but "there is a
+stronger version of this claim that the dialogue actually makes, and here
+it is." If you cannot write that stronger version out, there is no entry.

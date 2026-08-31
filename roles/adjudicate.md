@@ -39,12 +39,41 @@ per candidate:
 ```
 ### C-NNN-01 — <proposition, restated if the restatement matters>
 
+**What is claimed.** <Two lines, both required. Written *before* the
+Verdict, and written from the dialogue rather than from propose's block —
+this is the field that stops you inheriting a framing and then defending
+it for the rest of the block.
+
+*Load-bearing?* — Is this a proposition the dialogue asserts and uses, or
+a decoration inside one: an intensifier, a count, an illustration, a
+figure of speech? Test it by deletion. If the dialogue would say the same
+thing with this element removed, propose has candidated a decoration; say
+so, grade it `malformed`, and move it to `## Overgraded`.
+
+*Strongest form* — The most defensible version of what is being claimed,
+in the claimant's own terms, before any falsification condition. Build it
+yourself before reading propose's, then say whether propose graded this
+version or a weaker one. Where the claim is about the book rather than
+about a verse, say so here, because that decides the E keying below. If
+the strongest form is not deniable as it stands, say so.>
+
 **Verdict.** T: <in>→<out>  E: <in>→<out>  M: <in>→<out>
 **Reader effect.** <in>→<out> — <where a reader's belief would actually
 settle, and whether you agree with propose. This is not M.>
-**E keyed to.** <the passage, per "E and the rest of the canon" in the
-README. A later text's use of Ezekiel is not evidence of what Ezekiel
-teaches; an earlier text he reaches for is.>
+**E keyed to.** <the passage AND the case, per "E and the rest of the
+canon" in the README: **case 1** (this chapter reaching backward), **case
+2** (the canon or the book as a whole, this chapter one witness among
+several), **case 3** (a later text using Ezekiel — evidence about that
+text, not about Ezekiel), or the words **chapter alone**. A later text's
+use of Ezekiel is not evidence of what Ezekiel teaches; an earlier text he
+reaches for is.
+
+"Chapter alone" is an affirmative claim that no other passage bears on
+this, and it is wrong for any claim about what the *book* teaches rather
+than what this verse says. Check propose's keying as well as your own: a
+book-level claim graded against a single verse will come out `not-taught`
+when the honest answer is `taught` under case 2, and that error is
+invisible from inside the block.>
 
 **Compression.** <Agree or disagree with propose's reading of whether the
 claim is a compressed gesture, and with the expansion it built. If
@@ -78,9 +107,12 @@ evidence, not by finding propose's reasoning plausible.>
 
 Candidate files written before 2026-08-30 have no **Compression**,
 **Reader effect**, **E keyed to**, or application fields, because the
-fields did not exist. Supply them yourself rather than recording them as
-absent; that is ordinary adjudication, not a complaint about the earlier
-run.
+fields did not exist. `candidates/001.md` and `candidates/002.md` also
+have no **What is claimed** and no case named on E, for the same reason.
+Supply them yourself rather than recording them as absent; that is
+ordinary adjudication, not a complaint about the earlier run. Expect the
+two shapes `## Overgraded` names to be commoner in those files than in
+later ones, since nothing was asking the proposer to check for them.
 
 A candidate whose proposition is malformed — not deniable, two claims in
 one, or an observation about the conversation rather than about the world
@@ -93,6 +125,15 @@ End with:
   raise. Give them full candidate blocks and new IDs continuing the
   numbering. Look hardest for ones where the dialogue is **wrong**, since
   those are the ones a first pass is least likely to write down.
+- `## Overgraded` — the counterweight to `## Missed`, and it is not a
+  softening of it. Candidates where propose, or you, graded a version of a
+  claim weaker than the one the dialogue makes. Give the strongest version
+  and the flags it deserves. Look hardest at two shapes: a candidate graded
+  `false` on a checkable detail sitting inside a claim that does not depend
+  on that detail, and a claim about the book graded against a single verse.
+  Decorations candidated as propositions belong here too, per **What is
+  claimed**. A run that fills `## Missed` and leaves this empty has probably
+  not looked at both, and should say why not.
 - `## The two priors` — where your cold prior and propose's differ, and
   whether any candidate turned on the difference. Two readers who came in
   believing the same wrong thing will agree all the way down and this
@@ -126,4 +167,6 @@ yourself; do not rely on it.
   easily falsify.** The Missed section asks you to look hardest for
   errors, and that appetite will find compressed gestures and render them
   as assertions nobody made. Build the strongest version first, then say
-  which version the dialogue's later use rests on.
+  which version the dialogue's later use rests on. This is not advice —
+  it is the **What is claimed** field, it is written before the verdict,
+  and `## Overgraded` is where it lands when propose did not do it.

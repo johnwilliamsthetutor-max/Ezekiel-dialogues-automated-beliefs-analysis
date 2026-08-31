@@ -36,8 +36,16 @@ but that they are never written down. It becomes `## Reach` below.
 A **proposition**, stated in your own words so that it could be false,
 which the dialogue as a whole would teach an attentive reader. Not a
 topic, not an observation about the conversation, not a turn-level
-remark. If you cannot write it as a sentence that someone could deny, it
-is not a candidate.
+remark.
+
+Deniability is a property the *claim* has to have, not a net you fish
+with. Do not go looking for sentences that could be false; find what the
+dialogue claims, state it at its strongest, and then ask how it could be
+false. If the strongest form turns out not to be deniable as it stands,
+that is a finding about the claim and you write it down — it is not a
+licence to grade a smaller and crisper neighbour instead. The **What is
+claimed** field below is where both of those judgements are made, and it
+is written before the proposition.
 
 The test is not "what was said last." It is: what would a careful reader
 come away believing, having read the whole thing? A claim raised and
@@ -59,6 +67,24 @@ candidate:
 
 ```
 ### C-NNN-01 — <the proposition in one sentence>
+
+**What is claimed.** <Two lines, both required. Written *before* the
+Proposition, because the Proposition must be a version of what you write
+here and not a version you found easier to deny.
+
+*Load-bearing?* — Is this a proposition the dialogue asserts and uses, or
+a decoration inside one: an intensifier, a count, an illustration, a
+figure of speech? Test it by deletion. If the dialogue would say the same
+thing with this element removed, it is not a candidate. Say so and stop —
+that is a completed judgement, not a skipped one, and it belongs in
+`## Reach` as a line rather than here as a block.
+
+*Strongest form* — The most defensible version of what is being claimed,
+in the claimant's own terms, before any falsification condition. Where
+the words admit a weak reading and a strong one, build the strong one.
+Where the claim is about the book rather than about a verse, say so here,
+because that decides the E keying below. If the strongest form is not
+deniable as it stands, say so.>
 
 **Proposition.** <stated at length if one sentence will not carry it.
 Your words, not the dialogue's. Say what it would take for this to be
@@ -91,9 +117,19 @@ and exactly.>
 
 **T:** <true | false | unassessable | unsettled> — <why>
 **E:** <taught | compatible | not-taught | contradicted | unsettled |
-n/a> / <the passage the verdict is keyed to> — <why. `not-taught` is not
-a demotion; `n/a` is an affirmative claim and needs the values you
-rejected. See "E and the rest of the canon" in the README.>
+n/a> / <the passage the verdict is keyed to> / <the case> — <why.
+`not-taught` is not a demotion; `n/a` is an affirmative claim and needs
+the values you rejected. See "E and the rest of the canon" in the README.
+
+Name the case as well as the passage: **case 1** (this chapter reaching
+backward to prior scripture), **case 2** (the canon or the book as a
+whole, this chapter one witness among several), **case 3** (a later text
+using Ezekiel, which is evidence about that text and not about Ezekiel),
+or the words **chapter alone**. "Chapter alone" is an affirmative claim
+that no other passage bears on this, and it is wrong for any claim about
+what the *book* teaches rather than what this verse says. A frame that is
+never named as a choice is not a judgement, and the chapter in front of
+you is the frame you will default to.>
 **M:** <held | not-held | retracted | unsettled> — <why. Say what you
 are relying on: endorsement, building on it, later use, or mere silence.
 Silence is weak; he lets some errors run to teach.>
