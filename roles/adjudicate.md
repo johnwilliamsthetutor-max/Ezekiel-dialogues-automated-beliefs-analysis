@@ -103,6 +103,11 @@ Append the post-adjudication rows to `index.tsv`, a row to `RUNS.md`, and
 anything you owe to `NOTES.md`. Commit:
 `ADJUDICATE: dialogue NNN — N moved, N stand, <what changed>`
 
+Then push to `origin` so the verdict is visible to the next instance:
+`git push origin main`. A `Stop` hook in `.claude/settings.json` also
+pushes committed work when your turn ends, as a backstop — but push
+yourself; do not rely on it.
+
 ## Discipline
 
 - Move a flag only on evidence. Movement is not the goal; the

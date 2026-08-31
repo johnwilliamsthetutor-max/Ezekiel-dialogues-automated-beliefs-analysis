@@ -159,6 +159,11 @@ Then append one row per candidate to `index.tsv` (see the header row
 there), a row to `RUNS.md`, and anything you owe to `NOTES.md`. Commit:
 `PROPOSE: dialogue NNN — N candidates, <the one that matters most>`
 
+Then push to `origin` so the run is visible to the next instance:
+`git push origin main`. A `Stop` hook in `.claude/settings.json` also
+pushes committed work when your turn ends, as a backstop — but push
+yourself; do not rely on it.
+
 ## Discipline
 
 - Judge **T from outside the frame** and **E from inside it**. Do not let
