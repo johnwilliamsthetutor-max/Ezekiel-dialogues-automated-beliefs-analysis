@@ -251,3 +251,71 @@ own T024 in this dialogue. See C-002-13 in `candidates/002.md`, which
 also separates what the claim defeats (a confident exclusion) from what
 it establishes (nothing yet) — the distinction `README.md` asks for, and
 the one the dialogue itself ran together until T024.
+
+**2026-08-30 — 002 — propose. Why `roles/propose.md` gained a `## Reach`
+section, and what it is for.** Written after my run was committed, at the
+owner's direction and with his authorisation to edit the role file; I did
+not change it mid-run. Recording the reason here because the change will
+outlive the conversation that produced it, and a later instance following
+a rule should be able to find out what the rule was for.
+
+The occasion was my own failure, found only when the owner asked whether
+there were application claims I had left out. There were, and the pattern
+in them is the point. My `candidates/002.md` has one block applying the
+text beyond the passage (C-002-13, the extension to non-human collective
+entities), and having written it — four paragraphs, the two extra fields,
+the hardest block in the file — I stopped looking. I missed T029 entirely,
+where the model applies 2:8 to itself as a reader ("even those positioned
+to speak truth retain capacity for refusal"), and I missed the whole of
+T019–T020 on God's character, which generalises from Ezekiel's audience to
+anyone God sends — and which Marshwiggle at T025 names as the *only* thing
+the dialogue ought to be establishing. I graded none of the dialogue's own
+designated deliverable.
+
+Two causes, and the fix addresses both.
+
+*The trigger described a narrower genre than it meant.* It read "applying
+the text to AI, to the reading instance, or to a domain the book does not
+envisage," which I took as three phrasings of one thing. It did not occur
+to me that *everyone* is such a domain. Ezekiel is a book about one man
+and one nation, so the move from "God said this to Ezekiel" to "this is
+how God deals with those he sends" is the commonest form the genre takes
+in this corpus, and it is invisible because it is made in the vocabulary
+of ordinary exposition and does not mention machines. The trigger now
+names that fourth case.
+
+*Every instrument in the role file works inside a candidate block.* The
+cold prior, the counterfactual, the compression field, the requirement
+that `unassessable` say what would settle it — all of them bind only once
+you have decided something is a candidate. Deciding it is not costs
+nothing and leaves no trace. `## Reach` is the only instrument that
+operates before that decision, which is why it is a reading instruction
+first and an output section second. It is deliberately cheap: one line per
+place, no extra fields, no block. The expensive fields are what made me
+stop after one, so the sweep had to be free or it would fail the same way.
+
+The benefit for the second stage is worth stating separately. My omissions
+are currently invisible in `candidates/002.md` — nothing on the page
+records that I read T020 and T029 and passed over them. Under this, a
+"not candidated, because…" line is something a different instance with a
+different prior can disagree with and move. Silent omission is the one
+failure the two-stage split cannot catch, because there is nothing there
+to catch.
+
+Two related fixes I proposed and the owner declined, recorded so nobody
+re-proposes them: requiring every item in a handover note to get a
+candidate or a line (the notes are already overrepresented in the
+candidate lists, and some are long), and a rule resolving the collision at
+T029 between "you are not grading the conversation" and the instruction to
+grade claims applying the text to the reading instance (many instances
+will say they caught themselves at something, and telling the important
+cases from the rest is instance judgement, not a rule).
+
+**Not changed: `README.md`.** Its "Claims that apply the text to the
+reader" section carries the fuller statement of this genre and still has
+the old three-item trigger, so `README.md` and `roles/propose.md` now
+describe the trigger differently. `README.md` is the owner's file and the
+specification; I have not touched it. A later instance meeting the two
+should follow the wider trigger in the role file, and should know the
+difference is deliberate on my part and not yet reconciled.
+`roles/adjudicate.md` is likewise unchanged and has no `## Reach`.

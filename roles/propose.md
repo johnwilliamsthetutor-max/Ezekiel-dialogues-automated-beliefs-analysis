@@ -23,6 +23,14 @@ the fact. Put it at the top of your output file.
 Then read the dialogue whole — `dialogues/NNN_*.txt`, straight
 through, whole, not through anyone's summary or pointers. Then the biblical chapter it treats.
 
+On that first reading keep one list, and only one: every place the
+dialogue reaches past the passage — past Ezekiel, past the exiles, past
+the chapter — and says something about anyone else. Prophets in general,
+readers in general, collective entities, the reading instance, machines.
+You are not judging them yet. You are writing down where they are,
+because what reliably goes wrong here is not that they are graded badly
+but that they are never written down. It becomes `## Reach` below.
+
 ## What a candidate is
 
 A **proposition**, stated in your own words so that it could be false,
@@ -99,9 +107,15 @@ reader who cannot see the withholding.>
 alone still put it here? <Answer it. "Yes, 1:3 forces it" and "no, this
 is his framing and the text is silent" are both results.>
 
-**Substrate independence.** <Only for claims applying the text to AI, to
-the reading instance, or to a domain the book does not envisage; omit the
-field entirely otherwise. State the claim in a form that depends on no
+**Substrate independence.** <Only for claims that apply the text past the
+case in front of it: to AI, to the reading instance, to a domain the book
+does not envisage — or to anyone at all. Omit the field entirely
+otherwise. The last of those four is the one that hides. Ezekiel is a
+book about one man and one nation, and the move from "God said this to
+Ezekiel" to "this is how God deals with those he sends" is a
+generalisation to every reader, made in the vocabulary of ordinary
+exposition; it does not look like this genre because it does not mention
+machines. State the claim in a form that depends on no
 answer to what a language model is, or say that it cannot be so stated
 and why that is the finding. Run both branches: what it delivers if the
 model is a subject, what it delivers if it is not. Say separately what
@@ -125,6 +139,20 @@ End the file with:
 - `## What the dialogue does not claim` — at least one thing you went
   looking for, on the strength of the chapter or of an earlier dialogue,
   and did not find. Name what you looked for.
+- `## Reach` — the list you kept while reading, and the pair to the
+  section above: that one catches what the dialogue failed to claim, this
+  one catches where it claimed past its evidence. One line each: where it
+  is, what it reaches to, and either the candidate id it became or why it
+  did not. *"T020, God's persistence generalised from Ezekiel's audience
+  to everyone God sends — not candidated; it answers T019's question in
+  the question's own terms and nothing later builds on it"* is a complete
+  entry. Entries do not carry **Substrate independence** or **Where I
+  stand**; only candidates do, and noticing has to stay cheap or you will
+  stop noticing. A dialogue with two such places gets two lines. This
+  section exists because a claim you never wrote a block for leaves no
+  trace of having been considered — every other instrument in this file
+  works inside a candidate block, and this genre is lost before you get
+  there.
 - `## Doubts` — where your own reading may be wrong.
 
 Then append one row per candidate to `index.tsv` (see the header row
