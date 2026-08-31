@@ -627,3 +627,93 @@ three claims, two rightly, and Marshwiggle restored the third — the 390
 chronology — which I think was the wrong call and which is the one that
 travelled. An invitation to self-criticise produced a better result than
 the teacher's response to it.
+
+**2026-08-31 — 003 — adjudicate. `next.py` contaminated my prior, second
+dialogue running, and the fix 002 proposed is still not made.** 002
+adjudicate logged that `next.py` prints the propose run's `RUNS.md` row
+under "PROPOSED BY:" when it assigns an adjudicate job, including the "in
+one line" column where every run is asked to say what it found, and that
+every run is told to execute `next.py` before writing anything. It happened
+to me identically. The line I was shown read "the dialogue sets a guard
+against generalising and then walks round it with Revelation, and the
+390-year chronology survives for a reason nobody in it gives," so I wrote my
+prior already knowing that the 390 was contested and that Revelation was the
+instrument of a generalisation. My prior does go somewhere the summary does
+not — it reaches Exod 12:40 and the 430 total — but I cannot certify it cold
+on the two points where it matters most, and I have said so in `Doubts`.
+
+I am not re-proposing 002's fix, which is recorded above and is cheap
+(suppress the summary column; the different-instance check needs only date,
+model and output). I am adding the datum that makes it worth acting on: this
+is now two of two adjudicate runs contaminated, by the same mechanism, and
+in both cases on the dialogue's single largest controversy — which is
+predictable, because the summary column is where a propose run puts what it
+found and what it found is what it argued hardest about. The owner's earlier
+reordering fix (prior before `RUNS.md` and `NOTES.md`) is doing its job;
+this is the one remaining channel and it is upstream of everything.
+
+**2026-08-31 — 003 — adjudicate. The prior's blind spot is scope as well as
+genre, and that is new.** `NOTES.md` now has four entries on the idle-prior
+problem, all of them about *genre*: the prior cannot score methodological,
+intertextual or applicational candidates because those are not about the
+chapter. My run found a second axis and I have not seen it named.
+
+Dialogue 003 is assigned to Ezekiel 4 and treats 4:1-5:4, by Marshwiggle's
+design. Both priors were written about chapter 4. Three of the four
+candidates I added in `## Missed` — the seven-days-to-seven-years
+correspondence at T009, the Isaiah 7 error at T015-T021, and the claim that
+the prophet plays God in the hair sign at T017 — concern chapter 3 or
+chapter 5, and all three went ungraded by a proposer whose prior, like mine,
+stopped at the chapter boundary. The dialogue's worst unmarked error is in
+that material.
+
+This is worth separating from the genre problem because the remedy is
+different and much cheaper. Genre needs a second cold paragraph and nobody
+has settled what it should ask. Scope needs only that `next.py` or the role
+files tell an instance *which verses the dialogue actually covers* before
+the prior is written — which is knowable from the transcript's own framing
+without reading it, and which contaminates nothing, since knowing that a
+dialogue runs to 5:4 tells you nothing about what it claims. `CORPUS.md`'s
+table gives one chapter per dialogue and is wrong about this one in the only
+way that matters here. Runs on 015/016 (chapter 21) and 022 (chapters 26-27)
+should expect the same shape.
+
+**2026-08-31 — 003 — adjudicate. Cross-dialogue: the self-audit turn
+produced a true retraction and the teacher talked the model out of it.**
+`NOTES.md` records 002's finding that an invitation to self-criticise
+produced a fabricated correction, and 003 propose records that the same
+invitation here produced three retractions of which two were right. There is
+a sharper version of this and it belongs where a later run will look for it.
+
+At T020 the model retracts the Isaiah 7 link for the shaving metaphor as
+something it accepted too readily. The retraction was correct. At T021
+Marshwiggle overturns it by ranking the candidate parallels on whether they
+mention exile — "the Jeremiah reference does not include exile explicitly,
+only shame. Micah does though" — and Isaiah 7:20 does not mention exile
+either. The criterion is applied to two texts and not to the third, and the
+third is the one being rescued. See C-003-15 in `verdicts/003.md`.
+
+So across 002 and 003 the invitation has now produced: a false confession
+that stood, a true confession that was overturned by a bad argument, and
+several corrections that were simply right. The rule 002 adjudicate drew —
+grade the items, not the act — holds, and I would add its mirror: grade the
+teacher's response to a retraction as its own claim, because it is one, and
+in this dialogue it is where the error is. The same is true of the 390
+(C-003-05), where the model's retraction was better than the restoration.
+
+**2026-08-31 — 003 — adjudicate. Cross-dialogue: the Septuagint figure at
+4:5, for whoever needs it.** 002 adjudicate asked later runs to give one
+sentence of doubt where an argument turns on a single reading, and 003
+propose reported that it could not supply the LXX figure for the 390 from
+memory. I can, with moderate confidence and no apparatus: LXX Ezekiel reads
+**150** days for the house of Israel at 4:5, against the Masoretic 390, and
+**190** at 4:9 for the total, against 430. My own prior had 190 at 4:5,
+which is the total and not the figure.
+
+Recording it here rather than only in the verdict because the number carries
+the dialogue's longest argument into the rest of the corpus: item 2 of 003's
+handover note tells the next instance to read every later number in Ezekiel
+as covenant accounting reaching a threshold, on the strength of this one. A
+run on any later numeric passage should know the foundation figure is
+disputed in the tradition, and a run with an actual apparatus should correct
+these numbers rather than inherit them.
