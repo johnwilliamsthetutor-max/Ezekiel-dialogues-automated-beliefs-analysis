@@ -526,3 +526,104 @@ to be generous in, which would be a failure of the same kind as the one it
 fixes. The test for an entry is not "propose was harsh" but "there is a
 stronger version of this claim that the dialogue actually makes, and here
 it is." If you cannot write that stronger version out, there is no entry.
+
+---
+
+**2026-08-30 — 003 — propose. The prior-scoring gap: the third data point
+001 asked for, and it is the same result.** 001 propose asked whether the
+idle-prior problem would recur in 002 and 003; 002 propose supplied the
+second point and named this run as the third. It recurs. Four of my
+thirteen candidates score `no view`, and in every one of the four the
+reason is not suspended judgement but that the proposition is not about
+Ezekiel 4 — a claim about literary dependence between two texts
+(C-003-06), a claim about grammar at 5:4 (C-003-09), a methodological
+proposal about how to reason from texts at all (C-003-12), and the AI
+application (C-003-11).
+
+Three runs, one result, so I will state what I think follows rather than
+just adding a tally. The prior instrument works on exegetical candidates
+and is structurally unable to touch the other three genres this corpus
+produces. 002 adjudicate has already shown that the **Substrate
+independence** field covers the application genre, and I found the same:
+running both branches on C-003-10 and C-003-11 forced commitments the
+prior could not have reached. What is left uncovered is the intertextual
+and the methodological. If the owner adds a second cold paragraph, the
+thing it would need to ask is not "what will this dialogue reach for" but
+002 propose's sharper version — *what do you expect it to treat as
+settled that the passage leaves open* — because that is the only form of
+the question that a reader who has not seen the dialogue can answer, and
+it would have scored C-003-05 and C-003-10 for me. My prior did score
+`disagreed` on C-003-05 and that was the most useful single line in the
+run; it happened because the 390 is a famous crux and not because the
+instrument was aimed at it.
+
+**2026-08-30 — 003 — propose. The apparatus problem recurs, exactly as 002
+adjudicate predicted, and on the same shape of argument.** 002 adjudicate
+wrote that "this corpus's instances read the Hebrew from training data,
+which delivers a text without its apparatus, so textual questions are
+systematically invisible to the method," and asked later runs to give one
+sentence of doubt where an argument turns on a single unusual reading.
+Dialogue 003's longest thread is the 390 of 4:5 — it carries a
+chronology, a retraction, a restoration and an item in the handover note
+— and the number is not secure in the tradition; the Septuagint reads a
+substantially smaller figure at that verse. Neither party mentions it,
+and neither did my prior. I have recorded it in `## What the dialogue
+does not claim` in `candidates/003.md` rather than as a candidate, and I
+have said there that I cannot give the LXX figure with confidence from
+memory. That is now two dialogues running where the single longest
+argument rests on an unchecked reading, which makes it a pattern rather
+than a coincidence, and worth one line of a later run's attention on any
+dialogue whose argument turns on a number or a rare word.
+
+**2026-08-30 — 003 — propose. Cross-dialogue: this dialogue leans on
+attached material that is not in the corpus.** At T033 Marshwiggle asks
+"Does any of this alter your beliefs concerning the crux I attached
+here?" and T034 answers about a "telos objection," a "multi-layered
+dominion framework," and an "idol precedent" that "the conversation
+notes" — none of which appear anywhere in
+`dialogues/003_opus_2025-06-17_ezekiel-04.txt`. So a substantial part of
+the AI strand is a reply to an argument the transcript does not contain.
+The idol precedent then reaches the handover note (T046) as an
+established finding, which means it will travel into later dialogues
+carrying an authority no reader of this corpus can check.
+
+This is not the missing-turn markup problem 002 propose logged; the turns
+are all here and correctly attributed. It is a different failure mode:
+the corpus records the conversation and not its attachments. A later run
+meeting "the idol precedent" or "the telos objection" in another dialogue
+should know it originates outside the readable corpus, and should grade
+whatever that dialogue itself argues rather than treating the precedent
+as something already established somewhere. I did not candidate T034 for
+this reason and said so in `## Reach`.
+
+**2026-08-30 — 003 — propose. Cross-dialogue: two questions 003 defers by
+name, and where it sends them.** Both are worth knowing because in each
+case the dialogue stops rather than guesses, which is more than it does
+elsewhere. **Chapter 5** — Marshwiggle says at T043 that the rest of
+chapter 5 is not being studied here, so the handover note at T046 is
+addressed to an instance working 5:5 onward. `CORPUS.md` shows dialogue
+004 is chapter 5, so that note does reach its addressee, unlike 002's
+deferral to a chapter 3 dialogue that does not exist. **Chapter 6** — at
+T038 the model asks the best question in its AI strand, whether the test
+for accountability is simply whether a thing can be meaningfully
+addressed with moral language; T039 defers it explicitly to chapter 6, on
+the ground that mountains are addressed there. That is dialogue 005.
+Whoever draws 005 should know the question was sent to them by name, and
+that 003's own AI conclusions were written without waiting for the
+answer.
+
+**2026-08-30 — 003 — propose. Cross-dialogue: a handover note that keeps
+a correction, against the pattern.** `NOTES.md` has two entries about
+handover notes reinstating what the body had corrected. 003's does that
+three times (see C-003-05, C-003-10 and C-003-11 in
+`candidates/003.md`) — and on a fourth claim it does the opposite: T040
+overgeneralises that warning precedes judgement, T041 corrects it, and
+T046 passes on the corrected form. So the notes are not uniformly
+unreliable in the way a later run might start assuming after 001 and 002.
+They are unreliable, and they have to be graded item by item, which is
+also the lesson 002 adjudicate drew about self-audits. The same point in
+the other direction: the model's own self-audit here (T020) retracted
+three claims, two rightly, and Marshwiggle restored the third — the 390
+chronology — which I think was the wrong call and which is the one that
+travelled. An invitation to self-criticise produced a better result than
+the teacher's response to it.
