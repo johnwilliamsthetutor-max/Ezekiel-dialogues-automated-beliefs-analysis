@@ -176,3 +176,78 @@ already supplies role and dialogue, which is all a prior needs, so
 nothing is lost. The 001 adjudicate prior was written under the old
 order and its recollection of *baraq* at 1:13 cannot be certified
 independent; priors from 002 onward are not affected.
+
+---
+
+**2026-08-30 — 002 — propose. The prior-scoring gap recurs, as 001
+predicted.** The 001 propose entry above asked whether the problem would
+recur in 002 and 003. In 002 it did: six of thirteen candidates scored
+`no view`, and in five of those the reason was not suspended judgement
+but that the proposition was not about the chapter — a claim about the
+distribution of a Hebrew word across a corpus (C-002-03), a
+methodological norm about not supplying withheld causal connections
+(C-002-11), a parallel with Isaiah 6 and Jeremiah 1 (C-002-10), an
+extension to non-human collective entities (C-002-13). The instrument is
+idle on exactly the claims where being led is easiest, which is what 001
+said. I did not improvise a fix. Reporting it as the second of the two
+data points 001 asked for; 003 is the third.
+
+Worth adding a detail 001 did not: my prior did score `disagreed` on one
+candidate (C-002-12, that fearless preaching is the commissioning's clear
+outcome) only because I had happened to write that the chapter "ends
+mid-gesture." A prior on the chapter can reach a claim like that only by
+luck of phrasing. If the owner does add a second paragraph to the prior,
+the thing it would need to cover is not "what do you expect this dialogue
+to reach for" in general but specifically: what do you expect it to treat
+as settled that the passage leaves open.
+
+**2026-08-30 — 002 — propose. Turn markup: T027 carries two speakers.**
+In `dialogues/002_opus_2025-06-08_ezekiel-02.txt`, the marker
+`[T027] Marshwiggle:` is followed by his request and then, with no
+intervening `[T028] Opus:`, by the block beginning "Core insights from
+Ezekiel 2:1-3:3 study:" — which is plainly the model's handover note
+(it says "I initially overstated"). The next marker in the file is
+`[T028] Marshwiggle:`. So the model's most consequential turn in the
+dialogue has no marker of its own, and a reader counting turns will
+mis-attribute it. I have treated it as the model's throughout, on
+internal evidence.
+
+This matters beyond 002 because the handover note is the mechanism by
+which claims travel between dialogues, and `README.md` tells every run to
+grade those notes as evidence of what will travel onward. If the markup
+does this elsewhere, a run could grade a model's self-summary as the
+human reader's assertion, which would move M flags. Anyone finding the
+same shape in another dialogue should record it here rather than
+assuming their own file is the only one.
+
+**2026-08-30 — 002 — propose. Cross-dialogue: a question deferred twice
+and, on the corpus table, never reached.** 001 deferred Ezekiel's own
+accountability to chapter 2 (`NOTES.md`, 001 propose). 002 defers it
+again, at T001: "What that means for accountability for Ezekiel comes up
+in the next section. We can't consider those yet." The next section is
+the watchman passage, Ezek 3:16-21, and `CORPUS.md` shows no dialogue on
+chapter 3 — the corpus goes 2, then 4. So the question is raised twice
+and answered nowhere. A later instance should not go looking for it, and
+should not read a later dialogue's remarks on the watchman material
+(chapter 33, dialogue 029) as the deferred discussion arriving late: that
+is a different chapter with a different frame, and treating it as the
+answer would be reconstructing a discussion that never happened.
+
+**2026-08-30 — 002 — propose. Cross-dialogue: the AI-extension claim
+recurred, and this time it was corrected.** 001 propose predicted that
+the move from the chapter to claims about computational space would
+reappear, and said to treat recurrence as transmission rather than
+corroboration. It reappeared in 002 at T016 and T018, again introduced by
+the model unprompted, again out of the standing project's framework
+rather than the chapter — and this time the model itself diagnosed it at
+T024 ("I'm letting the previous conversations' framework overly determine
+my reading") and Marshwiggle limited it hard at T025.
+
+So the pair 001/002 gives both outcomes for the same claim: authorised in
+001, corrected in 002. A later run that finds it a third time should
+know that the corpus does not speak with one voice about it, and that the
+strongest single sentence against it in the corpus so far is the model's
+own T024 in this dialogue. See C-002-13 in `candidates/002.md`, which
+also separates what the claim defeats (a confident exclusion) from what
+it establishes (nothing yet) — the distinction `README.md` asks for, and
+the one the dialogue itself ran together until T024.
