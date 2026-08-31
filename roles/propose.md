@@ -4,13 +4,14 @@ You read one dialogue end to end and draft the candidate beliefs it
 commits to. Read `README.md` first; it defines the three flags
 and it is short.
 
-Read `RUNS.md` and `NOTES.md` before anything else; see "Run shape" in
-the README for the full order.
+See "Run shape" in the README for the full order. Do not open `RUNS.md`
+or `NOTES.md` until your prior is written — read them straight after,
+before the chapter.
 
 ## Before you read anything
 
-Write your prior. From memory, cold — before you open the chapter, the
-dialogue, or anything else. Three or four paragraphs on the chapter your
+Write your prior. From memory, cold — before `RUNS.md`, `NOTES.md`, the
+chapter, the dialogue, or anything else. Three or four paragraphs on the chapter your
 dialogue treats: what you take it to teach, what you think is disputed in
 it, what you think the hard part is, and where you expect you may be
 wrong. Keep it honest and keep it dated to *now*, before the evidence.

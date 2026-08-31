@@ -299,15 +299,21 @@ one dialogue and propose the next.
 1. `git status` — should be clean. If it is not, look at the diff, salvage
    what is coherent, commit it prefixed `RECOVER:`, and go on.
 2. `python3 next.py` for your role and dialogue, unless your
-   launch named both. Read `RUNS.md` and `NOTES.md`. Then this file.
-   Nothing else yet — in particular, not the dialogue.
+   launch named both. Then this file. Nothing else yet — in
+   particular, not `RUNS.md`, not `NOTES.md`, and not the dialogue.
 3. **Write your prior — or, if your run has two roles, both priors —
-   now.** Before the chapter, before the dialogue, before any candidate
-   file. An instance doing two roles writes both cold at the start of the
-   run, because by the time it reaches its second role it will have read
-   a dialogue and will no longer have a prior worth the name. Commit
-   them; that timestamps them.
-4. Do the role, per `roles/propose.md` or `roles/adjudicate.md`.
+   now.** Before `RUNS.md`, before `NOTES.md`, before the chapter,
+   before the dialogue, before any candidate file. `next.py` has
+   already given you your role and dialogue, which is all a prior needs;
+   `RUNS.md` and `NOTES.md` on your dialogue carry the propose run's own
+   row and notes, which have named specific verses to check, and a prior
+   written knowing where to look is not cold. An instance doing two
+   roles writes both cold at the start of the run, because by the time
+   it reaches its second role it will have read a dialogue and will no
+   longer have a prior worth the name. Commit them; that timestamps
+   them.
+4. Now read `RUNS.md` and `NOTES.md`. Then do the role, per
+   `roles/propose.md` or `roles/adjudicate.md`.
 5. Append your candidate rows to `index.tsv`. Commit the output file.
 6. Append your row to `RUNS.md`, and anything you owe to `NOTES.md`.
    Commit.

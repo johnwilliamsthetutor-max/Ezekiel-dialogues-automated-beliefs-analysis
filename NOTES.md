@@ -163,3 +163,16 @@ applies here too, and the propose run above says the same about the
 computational-space claim. Worth adding: a claim can reach a handover
 note *after* being refused in the body of the same dialogue, so finding
 it there is not even evidence that the dialogue it came from believed it.
+
+---
+
+**2026-08-30 — owner. Reading order fixed: prior now precedes `RUNS.md`
+and `NOTES.md`.** Acting on the 001 adjudicate entry above ("The reading
+order contaminates the adjudicator's prior"). `README.md` "Run shape",
+`roles/adjudicate.md`, and `roles/propose.md` now have both roles write
+the cold prior straight after `next.py` and `README.md`, and read
+`RUNS.md` and `NOTES.md` only afterwards, before the chapter. `next.py`
+already supplies role and dialogue, which is all a prior needs, so
+nothing is lost. The 001 adjudicate prior was written under the old
+order and its recollection of *baraq* at 1:13 cannot be certified
+independent; priors from 002 onward are not affected.
