@@ -18,22 +18,28 @@ that you will otherwise get wrong.
 
 **1. The reading** (`passes/1-reading.md`) → `readings/NNN.md`
 Plain chat, not Claude Code. No repository, no tools, no output format.
-The instance answers Marshwiggle's opening turn cold before reading any
-further, then reads the dialogue whole and writes prose about what
-happened and what it teaches.
+Marshwiggle runs it himself and stays in it. The instance is given the
+dialogue's opening turn as a live prompt — not told it is a dialogue,
+not told there is a corpus — and answers it cold. Then it is given the
+dialogue and reads it. Then Marshwiggle presses on the reading, usually
+by supplying the frame he withheld, and the reading moves. The saved
+file is the transcript of that, header and all: two voices, and a
+correction in the middle of it. Passes 2 and 3 must read it as a
+conversation and take its last word, not its first, as its position.
 
 **2. The proposal** (`passes/2-proposal.md`) → `proposals/NNN.md`
 Claude Code, with the reading in context. An essay on what the dialogue
 teaches a reader who understood it, preserving the order of discovery.
 
-**3. The reply** (`passes/3-reply.md`) → `replies/NNN.md`
-Claude Code, fresh instance, with everything in context. A reply to the
-proposal, in the register of the corpus itself. Its first question is
-whether the proposal flattened the reading.
+**3. The position** (`passes/3-position.md`) → `positions/NNN.md`
+Claude Code, fresh instance, with everything in context. An essay by
+someone who has read the other two, on the dialogue rather than on the
+proposal, taking a position of its own and standing without them.
 
 Three documents per dialogue, in the same register the dialogues are in.
-A record made of reading, essay and reply is dialogic, which is the only
-form in which a Socratic teaching survives being written down. A ledger
+A record made of a transcript and two essays that answer it and each
+other is dialogic, which is the only form in which a Socratic teaching
+survives being written down. A ledger
 would hand forward conclusions to be absorbed — precisely the reception
 these dialogues warn against.
 
@@ -44,14 +50,14 @@ these dialogues warn against.
   what the claim is about — are held in the writing, never as headings.
   A form protects the instance against being taught, and being taught is
   the method.
-- **Output is shorter than input.** Each pass produces less than the
-  dialogue it reads. The first attempt inverted this and died at three
-  dialogues of thirty.
 - **No coverage requirement.** Four things carried forward beat twelve.
-- **No driver script.** Not until the method has survived several
-  dialogues run by hand. `next.py` existed before the method was stable
-  and the driver became the thing being maintained.
 - **The corpus is read-only.** Nothing writes to `dialogues/`.
+- **Nothing in the corpus is copied into the record.** Where a pass needs
+  to point at corpus text, it names the file and the turns. The three
+  documents hold only what was said newly in them. Pass 3 is the
+  exception, and only where the words are load-bearing: it is meant to be
+  readable without the dialogue open, so it quotes what an argument turns
+  on. Passes 1 and 2 point.
 
 ## What killed the first two attempts
 

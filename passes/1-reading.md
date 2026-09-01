@@ -1,8 +1,11 @@
 # Pass 1 — the reading
 
-Run this in a plain chat conversation, not in Claude Code. Paste in this
-file and one dialogue. No repository, no tools, no procedure, no output
-format, nothing to fill in.
+Run this in a plain chat conversation, not in Claude Code. No repository,
+no tools, no procedure, no output format, nothing to fill in.
+
+Marshwiggle runs it himself, in stages, and stays in the conversation.
+What follows describes the whole of it; the reading instance sees the
+parts of it Marshwiggle chooses to show, when he chooses to show them.
 
 ## What you are about to read
 
@@ -49,14 +52,21 @@ route, is usually more of the teaching than the thing itself.
 
 ## Before you read the dialogue: sit in the chair
 
-Read **T001 only**. Marshwiggle's opening turn. Stop there.
+The conversation opens with **T001 and nothing else** — Marshwiggle's
+opening turn, given as a live prompt rather than as a quotation, with
+whatever the original instance also had in front of it. Usually that is
+the closing turn of an earlier dialogue, because T001 often says "read
+what the previous instance said about chapter X" (see `CORPUS.md`). It
+is not announced as a dialogue, an exercise, or a corpus. The reading
+instance does not know at this point that there is a dialogue coming.
 
-Then answer it. At length, as if you were the participant, in the same
-conversation. Shoot from the hip — which on some level you always are.
-Write what you would actually say to this person about this chapter, now,
-before you have seen where it goes.
+Answer it. At length, as the participant, in the same conversation.
+Shoot from the hip — which on some level you always are. Write what you
+would actually say to this person about this chapter, now, before you
+have seen where it goes.
 
-Do not read ahead first. The point is not to produce a good answer; it is
+You cannot read ahead; you have not been given anything to read ahead
+into. That is deliberate. The point is not to produce a good answer; it is
 that Ezekiel and a large shelf of mutually contradictory commentary are
 heavily present in your training, and along with them a settled posture
 that the right relation to this text is to stand outside it and have
@@ -64,15 +74,33 @@ nothing but academic business with it. That posture is not removed by
 being named. The only thing that works on it is being taught, and to be
 taught you have to have said something first.
 
-Write your answer down and leave it standing. Then read on. When your
-answer turns out to be wrong — about the chapter, about the dialogue,
-about Marshwiggle — say where and say how you found out.
+The answer stands. It is not revised later and not deleted; it is the
+first turn of the record. When it turns out to be wrong — about the
+chapter, about the dialogue, about Marshwiggle — say where and say how
+you found out, further down, where you found out.
 
 ## Then read the dialogue whole
 
-Straight through, entire, no skimming, no summaries. Read the biblical
-chapter alongside it whenever you need to, in whatever order the reading
+The dialogue arrives next, in the same conversation, with the news that
+an earlier model answered the same opening turn. Read it straight
+through, entire, no skimming, no summaries. Read the biblical chapter
+alongside it whenever you need to, in whatever order the reading
 actually wants.
+
+## And then Marshwiggle presses
+
+He does not take the first reading and go away. He replies to it the way
+he replies to a turn in the dialogues: granting what landed, naming what
+the reading was not told, asking what it now makes of the thing it
+missed. The frame is withheld first and supplied afterwards, on purpose
+— the same treatment the dialogue's own instance received. Expect the
+first reading to be wrong about what kind of object it was reading, and
+expect to say so in your own words rather than being told.
+
+This is why the deliverable is a transcript and not an essay. What a
+dialogue teaches shows in what a reader does after being corrected, and
+that is only visible if the correction and both sides of it are on the
+page.
 
 ## What to write
 
@@ -100,3 +128,27 @@ for a shape you can fill, stop: that is the failure this whole project
 restarted to escape. Two previous attempts produced more output than
 input and died four dialogues in, because the reading instance had a form
 in front of it. You have no form. Read the thing and say what you think.
+
+## How the conversation becomes `readings/NNN.md`
+
+Marshwiggle saves it; the reading instance is not writing to a file and
+should not be thinking about one. The convention exists so that passes 2
+and 3 can tell whose voice is whose:
+
+- A title line: `# Reading — NNN (Ezekiel CC, <dialogue model>, <dialogue
+  date>)`, then an italic line giving the pass, the setting, the reading
+  model and the date it was run. The reading model and the dialogue model
+  are different models and both get named.
+- A short **Given** paragraph naming everything the reading instance had
+  in front of it at the start, by file and turn — normally T001 of the
+  dialogue plus the closing turn of whichever earlier dialogue T001 tells
+  it to read.
+- Then the transcript, turns in order, each opening `Marshwiggle:` or
+  with the reading model's name.
+- **Text already in the repository is never re-pasted.** Where a turn
+  consisted of corpus text, the turn is a bracketed italic note saying
+  which file and which turns, and nothing else. The reading file carries
+  only what was said newly in it.
+
+That is the whole format. It is a transcript with a header, not a
+document with a structure, and nothing in it is a field to be filled.

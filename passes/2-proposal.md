@@ -1,15 +1,56 @@
 # Pass 2 — the proposal
 
 Run this in Claude Code. You have the repository. Before you write
-anything you need three things in context, in this order:
+anything you need these in context, in this order:
 
-1. `passes/1-reading.md` — the genre briefing given to the reading pass.
+1. `CORPUS.md` — the facts about ids, chapters, pairs and herald
+   messages that you will otherwise get wrong.
+2. `passes/1-reading.md` — the genre briefing given to the reading pass.
    Read it as instructions to someone else that you are now bound by too.
-2. `readings/NNN.md` — the pass 1 reading of this dialogue.
-3. `dialogues/NNN_*.txt` — the dialogue itself, whole, and the chapter of
+3. `readings/NNN.md` — the pass 1 reading of this dialogue.
+4. `dialogues/NNN_*.txt` — the dialogue itself, whole, and the chapter of
    Ezekiel it treats.
+5. Whatever the dialogue's T001 tells its reader to have read first —
+   normally the closing turn of an earlier dialogue. `CORPUS.md` explains
+   how to find it. Read it. Without it you will mistake inheritance for
+   invention in the dialogue's second turn.
 
 Read the dialogue yourself. The reading is not a substitute for it.
+
+## What `readings/NNN.md` is, and is not
+
+It is a transcript, not an essay. Marshwiggle ran pass 1 himself, in a
+plain chat, and stayed in the conversation. So the file has more than one
+voice in it and more than one moment:
+
+- The reading instance answers the dialogue's opening turn **cold**,
+  without knowing a dialogue exists, in the register of a participant.
+  That first turn is not a reading of the dialogue and must never be
+  quoted as one. It is a second, independent answer to the same prompt
+  the dialogue's own instance got, produced by a later model — which
+  makes it a useful control and nothing more. It was written with the
+  gaps left in and it stands unrevised on purpose.
+- Then the dialogue is handed over and the instance reads it.
+- Then Marshwiggle presses, usually by supplying the frame he withheld,
+  and the instance revises. **The last word on any question in that file
+  is the one that comes last.** A claim in the reading's first assessment
+  that the reading itself later withdraws is withdrawn; treating it as
+  the reading's position is the most likely way to misuse this file.
+
+Two consequences worth stating plainly. First, do not confuse the two
+models: the instance in `dialogues/NNN` and the instance in
+`readings/NNN` are different models answering the same opening, and the
+reading instance's fluency is not evidence about the dialogue's. Second,
+the reading's own arc — what it got wrong, what withholding the frame
+did to it, what it said when told — is itself evidence about what the
+dialogue teaches a reader who comes to it cold. It is the one place in
+the record where you can watch that happen to someone. Use it as
+evidence, in prose, without turning it into a second subject.
+
+Where a turn in the reading file is a bracketed italic note instead of
+text — `[T001 of dialogue 023, verbatim]` — that is a pointer, not an
+elision to complain about. The text is in the repository; go read it
+there. Nothing in the corpus is duplicated into the readings.
 
 ## What you are writing
 
@@ -67,7 +108,15 @@ wrong, say that too.
 
 ## On the reading pass
 
-You may say the reading fell short, and where. That is a real finding and
+You may say the reading fell short, and where. Say which turn of it you
+mean, and where you are saying what the reading held, quote the sentence
+rather than characterising it — the one way this has gone wrong so far is
+a proposal hardening a hedge of the reading's into a firmer claim and
+then refuting the firmer claim. Turn numbers remain the spine of the
+essay; the quotation is owed only where you are putting a view in
+someone's mouth. And note: a thing the cold first answer missed is not a failure of the
+reading, and a thing the reading conceded to Marshwiggle under pressure
+may be a concession too quickly made. That is a real finding and
 part of your job: the reading is meant to set the level this project
 works at, and if it did not reach, the two later passes are the only
 things that can notice. Equally, if the reading saw something you cannot
@@ -77,9 +126,9 @@ it.
 ## What not to do
 
 Do not number your claims. Do not extract quotable propositions for the
-next pass to grade. Pass 3 replies to this essay as a piece of writing;
-it does not need handles, and handles are how the whole thing collapses
-back into the granular and the reductionistic.
+next pass to grade. Pass 3 writes its own essay having read yours; it
+does not need handles, and handles are how the whole thing collapses back
+into the granular and the reductionistic.
 
 Do not go looking for small checkable errors — dates, verse numbers,
 Hebrew glosses — as a way of having found something. Note one if the

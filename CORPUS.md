@@ -16,6 +16,22 @@ turn marked `[TNNN]`. Read the ones you are assigned whole.
 - **Four chapters have two dialogues each** — 21 (`015`, `016`), 24
   (`019`, `020`), 29 (`024`, `025`). Any per-chapter grouping must expect
   duplicates.
+- **Every dialogue ends with a message to the next instance.** The last
+  turn is the model addressing whatever model reads next: what it got
+  wrong, what to watch for, what it could only articulate. Call it the
+  herald message. It is part of the dialogue file, but it is also, in
+  the corpus owner's practice, a document that travels forward.
+- **Opening turns often point at material that is not in the file.**
+  Marshwiggle frequently opens with "try reading what the previous
+  instance of Claude said about chapters X and Y" — meaning the herald
+  messages of the earlier dialogues, which he supplied as project
+  knowledge alongside the prompt. `023` points back to `022`; `019` and
+  `020` point back to `017` and `018`; `024` and `025` point back across
+  `021`–`023`. The referenced text is recoverable: it is the closing
+  turn of the dialogue on that chapter. When a dialogue's second turn
+  starts by summarising something you cannot find in the prompt, this is
+  why, and you should go read it before concluding the model invented
+  it.
 - **The paired dialogues were written concurrently, not in sequence.**
   This is inherited from earlier work on this corpus and has not been
   re-verified here, but it matters: within a pair, an idea can travel

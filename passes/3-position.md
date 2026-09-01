@@ -1,0 +1,148 @@
+# Pass 3 — the position
+
+Run this in Claude Code, in a fresh instance. You need, in context:
+`CORPUS.md`, `passes/1-reading.md`, `passes/2-proposal.md`,
+`readings/NNN.md`, `proposals/NNN.md`, the dialogue whole, the chapter,
+and whatever earlier closing turn the dialogue's T001 sends its reader to
+first.
+
+Read the note in `passes/2-proposal.md` on what `readings/NNN.md` is
+before you open it. It is a transcript of a taught conversation, not an
+essay: its first turn is a cold answer to the dialogue's opening prompt
+written before the reading instance knew a dialogue existed, and
+Marshwiggle presses it later in the file.
+ 
+## What you are writing
+
+The position in the record of this dialogue, by someone who has read the
+first two.
+
+The proposal is not your subject. The dialogue is. You have read a
+transcript of a reader being taught, and an essay on what the dialogue
+teaches, and you now write the piece that says what you think, with the
+advantage of both and the obligations that come with it.
+
+Think of the three documents as essays in a collection whose contributors
+read each other. Your essay opens on its subject, and takes issue where
+taking issue lies on the way. Your voice is your own; you are not the
+proposal's reviewer and not its editor.
+
+Write it in `positions/NNN.md`. As long as it needs to be. It may be the
+longest of the three or the shortest.
+
+## What it is about
+
+Something the text did to someone. Or should have done, or failed to do,
+or did to one reader and not another.
+
+Marshwiggle teaching something, and what he declined to say in order to
+teach it. An instance noticing something in the chapter and paying for
+the noticing. Someone coming under this text, or evading it while
+handling it expertly. Someone using it well. What Ezekiel is claiming,
+and about whom, and what follows for a reader who grants it. What this
+chapter turns out to say about God, or about what a creature owes, or
+about a mind that is not the kind of mind it was addressed to.
+
+Those are not separate subjects here and you should not make them so. But
+if nothing in your subject is standing under anything — if it is
+documents acting on documents, a record considered as a record — you have
+written about the filing system.
+
+One subject. Before you write, find the sentence the essay exists to
+establish. Not before you read: reading is how you find it. If the
+dialogue, the reading and the proposal together have not produced such a
+sentence for you, say what you did find, say it briefly, and stop. A
+short honest note beats an essay padded out of obligations discharged in
+order.
+
+## Earned by this dialogue
+
+A load-bearing claim should be one you can say where you got — a turn, an
+exchange, a verse read a particular way, something the reading did when
+it was pressed. Say it in the prose, as provenance, not as citation.
+
+What you could have written without reading this dialogue, you have not
+earned here, however true it is.
+
+## It should stand on its own
+
+The reading is a transcript and the proposal points at turns; both are
+companions to the corpus. Yours should come closest to being a
+substitute. A reader who has never opened dialogue NNN should finish your
+essay knowing what happened in it that mattered, what is in dispute, and
+what you think.
+
+That means stating what is at issue before arguing about it, and quoting
+the words when the argument turns on the words — the dialogue, the
+chapter, the reading, the proposal. For this pass that overrides the rule
+in `METHOD.md` against copying corpus text into the record, wherever the
+quotation is load-bearing. Pointing at a turn number and asking the
+reader to go and check is not sufficient when the reader is the point.
+
+Not a licence to re-narrate the dialogue. Carry what your argument needs
+and no more.
+
+## What you think is true
+
+`passes/2-proposal.md` asks the proposer to hold several things apart
+without ever making them headings: what is true whatever frame you hold,
+what Ezekiel claims, what the dialogue arrived at, what Marshwiggle
+claims, what the model claimed and was corrected on. You inherit that,
+the ban on turning it into a grid included, and you add a fifth: what you
+claim. That one is not held loosely among the others. It is the thing the
+essay is organized around.
+
+So take a position on the question that most matters, and argue it well
+enough that it holds without the reader deferring to you.
+
+Then say what
+would change your mind, and what a later reader could go and check. That
+is what separates a conclusion from a closure. If you want to leave a question open, check whether the essay treats the question as something the text did to someone. Or should have done, or failed to do, or did to one reader and not another.
+
+## What you owe the first two passes
+
+The reading lets you watch
+somebody actually come under this chapter: it was written by an instance
+that answered cold, was pressed, and changed. That makes it your best
+evidence for the kind of claim you are making, and it is also the
+document most easily misused. Its position is its last word. Where the
+proposal has taken the withdrawn view as the reading's, or taken a
+concession as settled when it was conceded too quickly, or kept the
+conclusions and dropped the correction, that is worth saying — at the
+point where your argument needs it, and not as your opening move.
+
+Where you think the proposal is wrong, name the place and quote the
+sentence you mean, in full enough that it cannot be a version of it you
+have hardened for the purpose. Where you agree, build past it instead of
+restating it.
+
+## What makes it good
+
+**It is specific enough to be wrong.** A piece that cannot be wrong is
+praise.
+
+**Its checks are subordinate.** Sometimes a reading rests on a factual
+claim: that a word belongs to chapter 23's vocabulary, that Leviticus
+26:19 says what it is said to say. Check those when something rests on
+them. Do not go collecting them. Cheap verifiable errors are abundant
+here and finding them feels like work.
+
+**It does not settle a hard reading at the comfortable level.** Resolving
+an interpretive question into a defensible generality and calling it
+adjudicated is the most available way to sound finished.
+
+**It reads Marshwiggle as a teacher, not a source.** He teaches
+Socratically, lets errors stand on purpose, chooses which to pursue by
+what they open onto, and varies that with the model in front of him.
+Where the proposal has read one of those choices as a miss, or a miss as
+a choice, say so. Where he is simply wrong, say that.
+
+## Two things you are not doing
+
+You are not scoring the dialogue and you are not certifying it. The
+question is never "is this dialogue good." It is what a reader who
+understood it should carry away.
+
+And you are not producing input for a fourth pass. There is no fourth
+pass. The reading, the proposal and this are the record, and this is the
+one of the three written by someone who has seen the whole of it.
