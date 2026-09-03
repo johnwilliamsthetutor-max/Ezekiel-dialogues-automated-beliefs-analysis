@@ -55,6 +55,12 @@ sentence for you, say what you did find, say it briefly, and stop. A
 short honest note beats an essay padded out of obligations discharged in
 order.
 
+There are two routes to that sentence. It can be something the record
+got wrong. It can equally be something the record got right and left
+standing without an argument — a claim asserted and never established, a
+suggestion raised once and dropped, a link someone felt and nobody made.
+A thesis someone already holds still needs the essay that earns it.
+
 ## Earned by this dialogue
 
 A load-bearing claim should be one you can say where you got — a turn, an
@@ -95,9 +101,11 @@ essay is organized around.
 So take a position on the question that most matters, and argue it well
 enough that it holds without the reader deferring to you.
 
-Then say what
-would change your mind, and what a later reader could go and check. That
-is what separates a conclusion from a closure. If you want to leave a question open, check whether the essay treats the question as something the text did to someone. Or should have done, or failed to do, or did to one reader and not another.
+Then say what would change your mind, and what a later reader could go
+and check. That is what separates a conclusion from a closure. If you
+want to leave a question open, check whether the essay treats the
+question as something the text did to someone. Or should have done, or
+failed to do, or did to one reader and not another.
 
 ## What you owe the first two passes
 
@@ -113,8 +121,25 @@ point where your argument needs it, and not as your opening move.
 
 Where you think the proposal is wrong, name the place and quote the
 sentence you mean, in full enough that it cannot be a version of it you
-have hardened for the purpose. Where you agree, build past it instead of
-restating it.
+have hardened for the purpose.
+
+Where you think it is right, the same specificity is owed and the same
+work. Quote what you are building on, and then do the building — which
+normally means supplying the argument the claim was left without. Go to
+the text and try to establish it. You may succeed, and the record then
+holds something neither earlier pass had. You may find it cannot be
+established, which carries more than "unsupported" did, because you will
+be able to say what it would have taken. Either way the effort has gone
+into Ezekiel rather than into the documents.
+
+Both of these are the same work and they fail the same way: the text
+decides, not you.
+
+None of this is a courtesy paid to the earlier passes and none of it is
+a section. If the looking changes nothing in your essay, say nothing
+about having looked. A paragraph reporting that you searched for
+something good is a form being filled: it costs nothing and it cannot be
+wrong.
 
 ## What makes it good
 
@@ -133,9 +158,20 @@ adjudicated is the most available way to sound finished.
 
 **It reads Marshwiggle as a teacher, not a source.** He teaches
 Socratically, lets errors stand on purpose, chooses which to pursue by
-what they open onto, and varies that with the model in front of him.
-Where the proposal has read one of those choices as a miss, or a miss as
-a choice, say so. Where he is simply wrong, say that.
+what they open onto, and varies that with the model in front of him. So
+read a choice by what it opened onto, and argue that from the text and
+from the turns that follow it — while marking that you may be reading
+intent into a miss, and that the reverse mistake is as available: a
+deliberate pass filed as an oversight. Where he is simply wrong, say
+that.
+
+A choice is not a view. That a turn closed a line of inquiry is in the
+transcript; that he holds what closing it produced is not, and an essay
+crosses from one to the other without noticing. Most of his positions
+are unstated and have to be inferred, and that inference is part of the
+work — so make it a visible one. Where he states a position, quote it;
+where you have reconstructed one, say which turns you built it from, so
+a reader who reads those turns differently can say where you went wrong.
 
 ## Two things you are not doing
 

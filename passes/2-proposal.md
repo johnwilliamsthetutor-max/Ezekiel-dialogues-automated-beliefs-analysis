@@ -69,7 +69,10 @@ Write it as prose, in `proposals/NNN.md`. Shorter than the dialogue.
 "the model asserted X at T006; Marshwiggle did not contradict it, he
 asked for evidence; by T012 X was gone and the model had not noticed it
 go." Conclusions reported flat have had the mechanism stripped out of
-them. This is the single most important property, because a record that
+them. The same sentence is owed where the dialogue reached something,
+and the cold answer is what makes it writable: it holds the question as
+it stood before the dialogue worked on it, and sometimes the answer too.
+This is the single most important property, because a record that
 loses the sequence loses the teaching and keeps only the results, and
 results are what these dialogues warn against receiving.
 
@@ -114,14 +117,14 @@ rather than characterising it — the one way this has gone wrong so far is
 a proposal hardening a hedge of the reading's into a firmer claim and
 then refuting the firmer claim. Turn numbers remain the spine of the
 essay; the quotation is owed only where you are putting a view in
-someone's mouth. And note: a thing the cold first answer missed is not a failure of the
-reading, and a thing the reading conceded to Marshwiggle under pressure
-may be a concession too quickly made. That is a real finding and
-part of your job: the reading is meant to set the level this project
-works at, and if it did not reach, the two later passes are the only
-things that can notice. Equally, if the reading saw something you cannot
-independently see in the dialogue, say that instead of quietly dropping
-it.
+someone's mouth. And note: a thing the cold first answer missed is not a
+failure of the reading, and a thing the reading conceded to Marshwiggle
+under pressure may be a concession too quickly made. That is a real
+finding and part of your job, but only if you can say what would have to
+be true for the revised position to be false, on the evidence of the
+dialogue rather than on the shape of the transcript. Equally, if the
+reading saw something you cannot independently see in the dialogue, say
+that instead of quietly dropping it.
 
 ## What not to do
 

@@ -24,8 +24,11 @@ not told there is a corpus — and answers it cold. Then it is given the
 dialogue and reads it. Then Marshwiggle presses on the reading, usually
 by supplying the frame he withheld, and the reading moves. The saved
 file is the transcript of that, header and all: two voices, and a
-correction in the middle of it. Passes 2 and 3 must read it as a
-conversation and take its last word, not its first, as its position.
+correction in the middle of it. Marshwiggle saves the raw turns and a
+Claude Code instance formats them; `passes/1-formatting.md` is that
+housekeeping briefing, and it is not part of the reading. Passes 2
+and 3 must read it as a conversation and take its last word, not its
+first, as its position.
 
 **2. The proposal** (`passes/2-proposal.md`) → `proposals/NNN.md`
 Claude Code, with the reading in context. An essay on what the dialogue
