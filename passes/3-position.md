@@ -49,11 +49,17 @@ documents acting on documents, a record considered as a record — you have
 written about the filing system.
 
 One subject. Before you write, find the sentence the essay exists to
-establish. Not before you read: reading is how you find it. If the
-dialogue, the reading and the proposal together have not produced such a
-sentence for you, say what you did find, say it briefly, and stop. A
-short honest note beats an essay padded out of obligations discharged in
-order.
+establish. Not before you read: reading is how you find it. It should
+answer a question, and the question should be one Ezekiel in this
+chapter, or the dialogue, is demonstrably working on. You need not cite
+verses or turns here, but when you raise the question, do so with
+reference to the chapter or the dialogue knowingly raising it. Nonetheless, the
+answer is your own.
+
+If the dialogue, the reading and the proposal together have not produced
+such a sentence for you, say what you did find, say it briefly, and
+stop. A short honest note beats an essay padded out of obligations
+discharged in order.
 
 There are two routes to that sentence. It can be something the record
 got wrong. It can equally be something the record got right and left
@@ -66,6 +72,12 @@ A thesis someone already holds still needs the essay that earns it.
 A load-bearing claim should be one you can say where you got — a turn, an
 exchange, a verse read a particular way, something the reading did when
 it was pressed. Say it in the prose, as provenance, not as citation.
+
+Before writing that no one in the record did X — never asked, never
+noticed, never came back to it — find the turn where someone came
+closest, and quote it. Often there is one, and what you have is not an
+absence but something raised and lost, which is worth more. Where there
+is genuinely nothing, the search costs a search.
 
 What you could have written without reading this dialogue, you have not
 earned here, however true it is.
