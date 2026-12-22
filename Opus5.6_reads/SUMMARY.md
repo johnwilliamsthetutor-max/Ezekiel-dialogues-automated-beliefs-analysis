@@ -2,7 +2,7 @@
 
 Covers 30 individual readings and 157 pair readings (not all 435 pairs: the run was scaled back, and the last 50 were chosen for importance). Written in stages by Opus 5.6 instances; counts are estimates.
 
-## 1. What the individual analyses have in common
+## What the individual analyses have in common
 
 **The closing message is weaker than the conversation (all thirty, in some degree).** This is the most constant finding. The message drops the best insights, states guesses as facts, or brings back claims that had been withdrawn. Reading after reading advises going back to particular turns and not relying on the message. What gets lost is often the hope, the limits that had been agreed, or the people in the chapter. The sharpest cases are 009, where the message reverses what had been worked out, and 005, 008, 012, 014 and 016, where it restores what had been given up or doubted.
 
@@ -89,7 +89,7 @@ A caution from the first part: some messages were asked to be compact or powerfu
 - 029 tells Marshwiggle that "the blood is no longer on your hands", which is not a reader's verdict to give, and wrongly says "house of Israel" is absent from the end of chapter 18 (see 18:31).
 - 030's "the flock has no verb" is contradicted by the sheep who trample and shove.
 
-## 2. What is distinctive in each dialogue
+## What is distinctive in each dialogue
 
 ### 001: Ezekiel 1
 
