@@ -85,7 +85,7 @@ Twice Opus hears a covenant breaking (Sinai in 003, David in 015) and Marshwiggl
 003 holds a better lead for the sword than the Leviticus 20 link 016 settles on: Leviticus 26, with its drawn sword and set face. "Ah, Lord GOD" at 4:14 wins a concession and at 20:49 wins none, a contrast neither has whole. Sonnet's test, whether God is the subject of its verbs, fails twice: Opus wrote such sentences while staying detached, and Sonnet had written them before confessing it never did.
 
 ### 003-017
-The iron wall says mediation is shut off, while 22:30 says a breach-stander was sought and not found, and neither dialogue sets the two side by side. 017 explains why guilt accumulates (blood cries out, the land is defiled and vomits), making it a condition of a place and not a ledger total. Leviticus 18, Abel and Noah give a firmer route beyond Israel than Revelation, with "reckless indifference" as a middle term between intended and mindless.
+The iron wall says mediation is shut off, while 22:30 says a breach-stander was sought and not found, and neither dialogue asks why Ezekiel is not the man. 017 explains why guilt accumulates (blood cries out, the land is defiled and vomits), making it a condition of a place and not a ledger total. Leviticus 18, Abel and Noah give a firmer route beyond Israel than Revelation, with "reckless indifference" as a middle term between intended and mindless.
 
 ### 003-018
 Chapter 23 fills in what 003 found unexplored: guilt told as seeing, craving, disgust and forgetting. A sentence can be irrevocable for its object and still warn its audience (23:48), and 018 reaches the balanced AI rule: do not assume exemption, do not assert application.
@@ -172,7 +172,7 @@ The gaze reverses: the city set to be seen by the nations is undone by what she 
 Chapter 24 answers chapter 5 in Hebrew: fury at rest (5:13; 24:13), not sparing (5:11; 24:14), and the comfort God will have beside the relenting he refuses, from one root. God profanes a sanctuary already defiled (5:11; 24:21), an earlier reason than the false security 019 cites. The diagnosed faults are opposite, sovereignty kept away from oneself and everything turned into self, so the cure for one can feed the other.
 
 ### 004-020
-Chapter 24 shows God taking over publicly what Jerusalem had done: she set blood on bare rock, and he sets hers there (24:7-8). Asking a model for what was new can drop what was known but not understood, as 004 did with Leviticus 26, and 020 settles too quickly that recognition is "worth these costs" when the tears forbidden are the prophet's.
+Chapter 24 shows God taking over publicly what Jerusalem had done: blood on bare rock (24:7-8). Asking a model for what was new can drop what was known but not understood, as 004 did with Leviticus 26, and 020 settles too quickly that recognition is "worth these costs" when the tears forbidden are the prophet's.
 
 ### 004-021
 004 expected the ruin itself to preach to the nations; in chapter 25 they see it and say "Aha!", so seeing did not suffice. The taunt foretold in 5:14-15 is judged here, and "furious rebukes" (5:15; 25:17) and "execute judgments" (5:10, 15; 25:11) show one language of fury facing both ways. Moab confuses two things: Jerusalem has no moral superiority, yet she is still distinct because of what God did with her.

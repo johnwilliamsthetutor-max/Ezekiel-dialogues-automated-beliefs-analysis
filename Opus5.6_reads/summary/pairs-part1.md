@@ -91,7 +91,7 @@ In 21:18–23 no glory appears, yet the LORD determines what Babylon's divinatio
 016 did what 001 said was needed, testing whether holiness is really in 21:7, then repented of it as "performative uncertainty". The passives Sonnet quotes against itself appear nowhere in its earlier turns. Babylon as the LORD's sword, judged in its place of origin, gives in an oracle what 001 rightly declined to take from the vision.
 
 ### 001-017
-001 alone could excuse silence and 017 could license overclaiming; 22:28 holds both, since the prophets whitewash and also say "thus says the Lord" when he has not spoken. Its diagnosis of "analytical distance" makes honest uncertainty over 22:16 look like deflection and stronger assent look like the cure.
+001 alone could excuse silence and 017 could license overclaiming; 22:28 holds both, since the prophets whitewash and also say "thus says the Lord" when he has not spoken. 017's diagnosis of "analytical distance" makes honest uncertainty over 22:16 look like deflection and stronger assent look like the cure.
 
 ### 001-018
 Ezekiel is shown something he did not summon and qualifies every noun; Oholibah sees a picture, lusts and sends messengers. The analyst notes that 23:15, which 018 passes over, uses both "appearance" and "likeness" of the Chaldeans on the wall. 018's "no neutral domains" rests on Marshwiggle's identification of the "righteous men" of 23:45 with Babylonians, when 23:22–26 would be sturdier.
