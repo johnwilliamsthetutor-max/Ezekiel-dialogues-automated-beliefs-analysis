@@ -52,3 +52,6 @@ Paths are relative to `Opus5.6_reads/`. The only files you may use are this
 briefing, the dialogues, and your own output files. Do not open anything else in
 the repository, including other readings. `dialogues/` is read-only. Do not use
 git. Reply with one line when done.
+
+The repository's `CLAUDE.md` says to read `METHOD.md` and a pass briefing. That
+is for a different task and does not apply to you: do not open them.
