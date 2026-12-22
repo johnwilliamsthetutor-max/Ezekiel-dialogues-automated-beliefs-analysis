@@ -1,0 +1,24 @@
+# Ezekiel 22: note written before opening dialogue 017
+
+From memory, without the dialogue or any text in front of me.
+
+**Shape.** Three oracles, each with its own word-event formula. (1) vv. 1-16: "Will you judge, will you judge the city of bloods?" An indictment of Jerusalem as a list of crimes. (2) vv. 17-22: the house of Israel has become dross (*sig*), to be gathered into Jerusalem as metals into a furnace and melted by the fire of wrath. (3) vv. 23-31: a land not cleansed or rained upon; its classes accused in turn (prophets or princes, priests, officials, prophets, people of the land); then the search for one man to stand in the breach, and none found.
+
+**What is hard in it.**
+
+- *Blood.* The word runs through the list in vv. 1-12 and binds together things a modern reader would sort separately: homicide, idolatry, contempt of parents, oppression of the stranger, the orphan and the widow, sabbath, sexual violations, bribes, interest. The list resembles the Holiness Code (Lev 18-20, 25). Is this a flattening of the moral and the ritual, or a claim that they are one fabric? "Me you have forgotten" closes the list (v. 12) and may be its root rather than one more item.
+- *"In you" (bak).* Repeated through the list. The city is the place in which it is done, and is also addressed as the doer. Who is guilty, when the addressee is a city?
+- *Each according to his arm* (v. 6): power as the only measure. The victims in v. 7 are those without an arm.
+- *v. 16, venichalt bak.* Either "you will be profaned through yourself in the sight of the nations" or, from *nachal*, "you will take possession"; some versions read "I shall be profaned through you". The verb form matters a good deal to who bears the shame.
+- *The furnace.* Refining imagery ordinarily promises silver at the end (Isa 1:25; Mal 3). Here nothing is said to come out. Is this refining at all, or only melting? The text says silver, bronze, iron, tin and lead "are dross". The end stated is knowledge: "you will know that I the LORD have poured out my wrath on you." One should not supply the missing silver silently, nor claim that its absence settles the matter. Gathering, elsewhere a word of rescue, is here gathering into the fire.
+- *v. 24.* "Not cleansed" (*lo metoharah*) or, with the Greek, "not rained upon"; is rain in a day of indignation a mercy or a judgment?
+- *v. 25.* Hebrew "conspiracy of her prophets"; Greek "whose princes". With the Hebrew, prophets are accused twice (vv. 25, 28).
+- *v. 26.* The priests' failure is a failure to distinguish: holy from common, unclean from clean. They hide their eyes from the sabbaths, "and I am profaned among them". Teaching the difference is their office; losing it does violence to torah.
+- *v. 28.* Whitewash (*tafel*), returning from chapter 13: false speech in God's name covers what the officials do. The prophets make the damage hard to see.
+- *v. 30.* The centre of difficulty. God seeks a man to build the wall and stand in the breach *before me*, *on behalf of the land*, *so that I should not destroy it*. The one from whom the city needs protecting is the one looking for the protector. Compare Moses (Ps 106:23; Exod 32) and Abraham over Sodom. And how is "I found none" to be taken when Ezekiel himself, and Jeremiah in the city, exist? Possible answers: Ezekiel is in exile and has been made mute as an intercessor (3:26); Jeremiah is forbidden to intercede (Jer 7:16; 11:14); the breach is a public office that requires someone with standing among the people; or the statement is rhetorical. None is given by the text.
+- *Relation to 14 and 18.* Chapter 14 says that Noah, Daniel and Job would save only themselves; chapter 18 insists each bears his own. Here one person could apparently have spared the land. The tension is real. One line of reconciliation: righteousness is not transferable, but standing in a breach is an act, not a transfer.
+- *v. 31.* "I have poured out", in a completed tense, though the city may not yet have fallen. "Their way I have set on their head": consequence and act of God at once.
+
+**What a reader would need.** The Holiness Code background; chapter 13 (breach, whitewash) and chapter 18 (the lists of the righteous and wicked man, of which this is the civic version); some sense that the class list is a list of safeguards, each failing in the way peculiar to its office. And patience with v. 30: the verse shows God wanting to be opposed. Any reading should be asked what it does with that wish, and with the fact that it goes unmet.
+
+**What I would watch for in a dialogue.** Whether the crimes against persons stay in view or vanish behind imagery; whether the furnace is made into comfort; whether the reader casts itself as the one in the breach; whether the textual uncertainties at vv. 16, 24 and 25 are admitted.

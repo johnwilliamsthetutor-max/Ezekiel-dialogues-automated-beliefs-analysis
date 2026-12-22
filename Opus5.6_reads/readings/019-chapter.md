@@ -1,0 +1,23 @@
+# Ezekiel 24: note written before opening the dialogue
+
+**Shape.** The chapter carries a date (ninth year, tenth month, tenth day), and Ezekiel is told to write the day down because Babylon has laid siege to Jerusalem "this very day". Then come two units. First, the pot (vv. 3-14): a cooking song or parable, followed by its interpretation, two "woe to the bloody city" sayings, and a verdict. Second, the death of Ezekiel's wife (vv. 15-24), with the forbidden mourning turned into a sign, and a closing promise that his mouth will be opened when a fugitive arrives (vv. 25-27). This is the hinge of the book: the judgment oracles against Jerusalem end here, the nations follow, and the fugitive comes in 33:21-22.
+
+**What is hard in the pot.**
+- The text is difficult. *Ḥel'ah* (vv. 6, 11, 12) is usually "rust" or "corrosion", but may be filth or scum. The bones are both fuel and contents (v. 5; many emend to "wood"). *Te'unim hel'at* (v. 12) is obscure. "No lot has fallen on it" (v. 6) is unclear.
+- The image shifts. It starts as a good meal with choice cuts, perhaps echoing the confident slogan of 11:3 ("this is the pot, we are the meat"). It becomes contents emptied out piece by piece, then an empty pot heated until the metal itself glows. The cleansing fails: the corrosion does not come out even by fire.
+- The blood on bare rock (vv. 7-8). The city did not cover the blood it shed; then God says "I have put her blood on the bare rock, so that it not be covered". Human brazenness and divine purpose are laid over the same act. Uncovered blood cries out (Gen 4:10; Lev 17:13; Job 16:18).
+- Verse 13: "because I cleansed you and you were not clean, you shall not be clean again until I have settled my fury on you". What was the earlier cleansing? Is the "until" a limit, and so a kind of hope, or only a threat?
+- Verse 14 piles up refusals: I will not hold back, not spare, not relent. The judgment is nonetheless "according to your ways".
+
+**What is hard in the wife's death.**
+- God says he is taking "the delight of your eyes" by a stroke (*maggefah*), and tells the husband not to lament, weep or shed tears. She is unnamed, accused of nothing, and dies, on the plain reading, for the sake of a sign. No reading should make this comfortable. It is fair to ask whether God kills her, or announces a death and gives it meaning; the Hebrew "I am taking from you" leans strongly to the first.
+- *He'aneq dom* (v. 17): "groan, be silent" or "groan silently". Grief is either forbidden altogether or only denied its public form. This matters greatly for what is being asked.
+- Verse 18 is extremely bare: I spoke to the people in the morning, my wife died in the evening, and I did in the morning as I was commanded. Ezekiel gives no protest and reports no feeling. Whether the bareness is obedience, numbness, or grief showing through is for the reader to judge. "Delight of your eyes" is the only word on the marriage, and it is God's.
+- The people ask what it means "for us" (v. 19). They see at once that it concerns them; no one is recorded as consoling him.
+- The parallel: the wife is to Ezekiel what the sanctuary is to the people, "the pride of your strength, the delight of your eyes, the longing of your soul". God profanes his own sanctuary. So God's position is double: he is the one who takes, and arguably also the one who loses. The second is an inference; the text does not say that God grieves.
+- The people's not mourning (vv. 22-23): command, prediction, or description of stupor? They will "rot away in your iniquities and groan to one another". It may be shock, lack of any rite adequate to the loss, or shame. Their sons and daughters left behind also fall; the human loss should not vanish behind the temple.
+- "Ezekiel shall be a sign (*mofet*) to you" (v. 24) is one of only two places where the book names him. The man becomes the message.
+
+**What is hard in the end.** Verses 25-27 seem to have the fugitive arrive "on that day", though the journey took months. The dumbness of 3:26 is to be lifted. Speech returns only when the worst is known, which suggests that the later words of hope need the loss to be admitted first.
+
+**What a reader needs.** To keep the two halves together: the pot that cannot be cleaned and the death that cannot be mourned are both about something past the ordinary remedy. To feel the cost to particular people and not only the lesson. To notice the recognition formula ("you shall know that I am the LORD") and ask what sort of knowing comes by such means. And to resist both easy defence of God and easy dismissal of the text.
